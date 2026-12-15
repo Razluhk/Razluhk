@@ -18,20 +18,38 @@ your own hardware instead of someone else's cloud.
 - **[Notepad++ Svelte Support](https://github.com/Razluhk/svelteplugin)**: syntax
   highlighting and autocomplete for Svelte 5 in Notepad++. MIT.
 
-Most of my daily work lives in private repositories: a bridge that turns your own GPU
-hardware into an AI backend for Nextcloud, a recipe-style automation engine, a local
-long-term memory for AI assistants with hybrid search, and a PII
-detection pipeline for German business documents.
+These are the parts that stand on their own. The larger share of my work is not public:
+I build and run a self-hosted Nextcloud platform for small businesses, with provisioning,
+staged updates and a catalog of apps on top, plus the local AI and automation that go
+with it.
 
 ## How I work
 
-- **Local first.** If it can run on one machine without a cloud call, it does.
-- **With AI coding agents, every day.** I plan, decide and review; agents do much of the
-  typing. That is why the commit counts are high.
-- **Tests are the spec.** Code changes until the tests pass, the tests do not change to
-  make the code pass.
-- **Measured, not assumed.** A feature counts as done once it has run against a real
-  instance.
+I write most code together with AI coding agents. That only works with rules that hold
+when nobody is watching, so the rules are built into the setup instead of written into a
+prompt.
+
+- **I decide, agents type.** Every choice with consequences goes on a decision sheet with
+  numbered options before any code is written. The answer is recorded and the code
+  follows it.
+- **Guardrails are hooks, not promises.** Tool and commit hooks stop an agent before it
+  pushes, adds a remote or reaches into a fenced directory. An agent cannot ship anything:
+  publishing is always a manual step of mine.
+- **Private data stays out of the model.** Customer data and personal content never enter
+  an AI context. Fenced paths are enforced, and secrets and personal data are redacted
+  before anything is stored or shared.
+- **Tests are the spec.** Code changes until the tests pass. Tests are never weakened to
+  get there, and no mock silently stands in for a real service.
+- **Done means measured.** A change counts once it has run on a real instance: a full
+  Nextcloud in Docker, browser checks in Chromium, Firefox and WebKit, then staging before
+  production.
+- **Root causes, not retries.** A bug is fixed where it starts. Wrapping it in a retry or
+  swallowing the error does not count as a fix.
+- **Lessons are kept.** A local memory store carries decisions, mistakes and the reasons
+  behind them from one session to the next, so the same error is not paid for twice.
+- **Small jobs go to small models.** Bounded, fully planned tasks run on a self-hosted
+  model and are accepted only with green tests. Judgement stays with the large model and
+  with me.
 
 ## Stack
 
