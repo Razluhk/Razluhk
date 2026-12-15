@@ -1,7 +1,8 @@
 # Hi, I'm Chris
 
-I build self-hosted software around Nextcloud: apps, automation and local AI that run on
-your own hardware instead of someone else's cloud.
+I build tools that take tedious work off people's hands, using current technology where it
+actually helps: automation, local AI and self-hosted apps that keep your data on your own
+hardware.
 
 ## Projects
 
