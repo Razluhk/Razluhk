@@ -35,5 +35,7 @@ detection pipeline for German business documents.
 
 ## Stack
 
-Python · PHP · Go · TypeScript and Vue · Nextcloud apps and ExApps (AppAPI) · Docker ·
-SQLite · Ollama
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="stack-dark.svg">
+  <img src="stack-light.svg" alt="Tech stack. Languages: Python, PHP, TypeScript, Go, Bash. Backend: FastAPI, Nextcloud AppAPI, Symfony, pytest, PHPUnit. Frontend: Vue, Svelte, Vite, three.js. Data: PostgreSQL, SQLite, MariaDB, Redis, ChromaDB. Local AI: Ollama, ONNX Runtime, MCP, Whisper. Ops: Docker, Swarm, Nginx, Forgejo, Playwright.">
+</picture>
