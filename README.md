@@ -1,8 +1,7 @@
 # Hi, I'm Chris
 
-I build tools that take tedious work off people's hands, using current technology where it
-actually helps: automation, local AI and self-hosted apps that keep your data on your own
-hardware.
+I turn current technology into tools that save people time: automation, local AI and
+self-hosted apps.
 
 ## Projects
 
