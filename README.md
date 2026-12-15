@@ -58,3 +58,7 @@ a lot of the typing, but what gets built, how it is checked and when it ships is
 
 This covers public and private work together. The public repositories show the Python,
 PHP, TypeScript and Vue part of it.
+
+## Elsewhere
+
+The less technical side of me is on [Bluesky](https://bsky.app/profile/razluhk.bsky.social).
