@@ -53,5 +53,8 @@ a lot of the typing, but what gets built, how it is checked and when it ships is
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="stack-dark.svg">
-  <img src="stack-light.svg" alt="Tech stack. Languages: Python, PHP, TypeScript, Go, Bash. Backend: FastAPI, Nextcloud AppAPI, Symfony, pytest, PHPUnit. Frontend: Vue, Svelte, Vite, three.js. Data: PostgreSQL, SQLite, MariaDB, Redis, ChromaDB. Local AI: Ollama, ONNX Runtime, MCP, Whisper. Ops: Docker, Swarm, Nginx, Forgejo, Playwright.">
+  <img src="stack-light.svg" alt="Tech stack. Languages: Python, PHP, TypeScript, Go, Bash. Backend: FastAPI, Nextcloud AppAPI, Symfony, pytest. Frontend: Vue, Svelte, Vite, Vitest, three.js. Data: PostgreSQL, SQLite, MariaDB, Redis, ChromaDB. Local AI: Ollama, ONNX Runtime, MCP, Whisper. Ops: Docker, Swarm, Nginx, Forgejo, Playwright.">
 </picture>
+
+This covers public and private work together. The public repositories show the Python,
+PHP, TypeScript and Vue part of it.

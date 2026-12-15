@@ -40,8 +40,6 @@
 <text x="429.8" y="92.0" fill="#1c1917" font-weight="600" textLength="59.0" lengthAdjust="spacingAndGlyphs">Symfony</text>
 <rect x="508.8" y="72" width="74.6" height="30" rx="5" fill="#e7dfcf"/>
 <text x="520.8" y="92.0" fill="#1c1917" font-weight="600" textLength="50.6" lengthAdjust="spacingAndGlyphs">pytest</text>
-<rect x="591.4" y="72" width="83.0" height="30" rx="5" fill="#e7dfcf"/>
-<text x="603.4" y="92.0" fill="#1c1917" font-weight="600" textLength="59.0" lengthAdjust="spacingAndGlyphs">PHPUnit</text>
 <rect x="28" y="127.0" width="8" height="8" rx="1.5" fill="#e4572e"/>
 <text x="46.0" y="136.0" fill="#6b645c" font-weight="400" textLength="67.4" lengthAdjust="spacingAndGlyphs">frontend</text>
 <rect x="160.0" y="116" width="49.3" height="30" rx="5" fill="#e7dfcf"/>
@@ -50,8 +48,10 @@
 <text x="229.3" y="136.0" fill="#1c1917" font-weight="600" textLength="50.6" lengthAdjust="spacingAndGlyphs">Svelte</text>
 <rect x="299.9" y="116" width="57.7" height="30" rx="5" fill="#e7dfcf"/>
 <text x="311.9" y="136.0" fill="#1c1917" font-weight="600" textLength="33.7" lengthAdjust="spacingAndGlyphs">Vite</text>
-<rect x="365.6" y="116" width="91.4" height="30" rx="5" fill="#e7dfcf"/>
-<text x="377.6" y="136.0" fill="#1c1917" font-weight="600" textLength="67.4" lengthAdjust="spacingAndGlyphs">three.js</text>
+<rect x="365.6" y="116" width="74.6" height="30" rx="5" fill="#e7dfcf"/>
+<text x="377.6" y="136.0" fill="#1c1917" font-weight="600" textLength="50.6" lengthAdjust="spacingAndGlyphs">Vitest</text>
+<rect x="448.1" y="116" width="91.4" height="30" rx="5" fill="#e7dfcf"/>
+<text x="460.1" y="136.0" fill="#1c1917" font-weight="600" textLength="67.4" lengthAdjust="spacingAndGlyphs">three.js</text>
 <rect x="28" y="171.0" width="8" height="8" rx="1.5" fill="#e4572e"/>
 <text x="46.0" y="180.0" fill="#6b645c" font-weight="400" textLength="33.7" lengthAdjust="spacingAndGlyphs">data</text>
 <rect x="160.0" y="160" width="108.3" height="30" rx="5" fill="#e7dfcf"/>
