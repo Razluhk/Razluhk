@@ -5,14 +5,14 @@ self-hosted apps.
 
 ## Projects
 
-- **[CertiSign](https://github.com/Razluhk/certisign)**: self-hosted e-signatures for
+- **[Filestead Sign](https://github.com/Razluhk/filestead-sign)**: self-hosted e-signatures for
   Nextcloud. Place signature fields by drag and drop, invite internal and external
   signers, get a PAdES-sealed PDF back next to the original. Python, Vue and TypeScript,
   AGPL-3.0.
-- **[E-Invoice Reader](https://github.com/Razluhk/erechnung-leser)**: shows received
+- **[Filestead Invoices](https://github.com/Razluhk/filestead-invoices)**: shows received
   e-invoices (XRechnung in UBL and CII, hybrid PDFs with an embedded invoice) in readable
   form, right in Nextcloud Files. PHP, AGPL-3.0.
-- **[Markdown and HTML Reader](https://github.com/Razluhk/html-viewer)**: a reading view
+- **[Filestead Reader](https://github.com/Razluhk/filestead-reader)**: a reading view
   for Markdown and HTML files in Nextcloud, rendered on the server and shown without
   scripts. PHP, AGPL-3.0.
 - **[Notepad++ Svelte Support](https://github.com/Razluhk/svelteplugin)**: syntax
