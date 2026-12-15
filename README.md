@@ -25,19 +25,16 @@ with it.
 
 ## How I work
 
-I write most code together with AI coding agents. That only works with rules that hold
-when nobody is watching, so the rules are built into the setup instead of written into a
-prompt.
+I design the system, make the decisions and stay close to the result. AI coding agents do
+a lot of the typing, but what gets built, how it is checked and when it ships is my call.
 
-- **I decide, agents type.** Every choice with consequences goes on a decision sheet with
-  numbered options before any code is written. The answer is recorded and the code
-  follows it.
-- **Guardrails are hooks, not promises.** Tool and commit hooks stop an agent before it
-  pushes, adds a remote or reaches into a fenced directory. An agent cannot ship anything:
-  publishing is always a manual step of mine.
-- **Private data stays out of the model.** Customer data and personal content never enter
-  an AI context. Fenced paths are enforced, and secrets and personal data are redacted
-  before anything is stored or shared.
+- **I decide before code is written.** Every choice with consequences goes on a decision
+  sheet with numbered options. I pick one, the answer is recorded and the code follows it.
+- **I look at the result myself.** I use what was built the way a user would, read what
+  changed and send it back when it misses the point. Green tests are where my own check
+  starts, not where it ends.
+- **I steer early.** When a direction turns out wrong, I stop it and change course instead
+  of polishing it. A small solution that really solves the problem beats a large one.
 - **Tests are the spec.** Code changes until the tests pass. Tests are never weakened to
   get there, and no mock silently stands in for a real service.
 - **Done means measured.** A change counts once it has run on a real instance: a full
@@ -45,11 +42,12 @@ prompt.
   production.
 - **Root causes, not retries.** A bug is fixed where it starts. Wrapping it in a retry or
   swallowing the error does not count as a fix.
-- **Lessons are kept.** A local memory store carries decisions, mistakes and the reasons
-  behind them from one session to the next, so the same error is not paid for twice.
-- **Small jobs go to small models.** Bounded, fully planned tasks run on a self-hosted
-  model and are accepted only with green tests. Judgement stays with the large model and
-  with me.
+- **Nothing ships on its own.** Publishing, releases and deployments are manual steps of
+  mine, and hooks make sure no tool can take them for me.
+- **Private data stays private.** Customer data and personal content never go into an AI
+  prompt, and secrets are redacted before anything is stored or shared.
+- **Lessons are kept.** Decisions, mistakes and the reasons behind them are written down
+  and carried forward, so the same error is not paid for twice.
 
 ## Stack
 
