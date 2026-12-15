@@ -1,4 +1,4 @@
-# Hi, I'm Razluhk
+# Hi, I'm Chris
 
 I build self-hosted software around Nextcloud: apps, automation and local AI that run on
 your own hardware instead of someone else's cloud.
