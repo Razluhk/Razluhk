@@ -24,11 +24,44 @@ I am publishing my projects piece by piece, so this list will grow.
 
 ## Stack
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="stack-dark.svg">
-  <img src="stack-light.svg" alt="Tech stack. Languages: Python, PHP, TypeScript, Go, Bash. Backend: FastAPI, Nextcloud AppAPI, Symfony, pytest. Frontend: Vue, Svelte, Vite, Vitest, three.js. Data: PostgreSQL, SQLite, MariaDB, Redis, ChromaDB. Local AI: Ollama, ONNX Runtime, MCP, Whisper. Ops: Docker, Swarm, Nginx, Forgejo, Playwright.">
-</picture>
-
-## Elsewhere
-
-The less technical side of me is on [Bluesky](https://bsky.app/profile/razluhk.bsky.social).
+<p>
+  <a href="#stack"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/label-languages-dark.svg"><img src="stack/label-languages-light.svg" alt="languages:"></picture></a>
+  <a href="https://github.com/python/cpython"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/python-dark.svg"><img src="stack/python-light.svg" alt="Python"></picture></a>
+  <a href="https://github.com/php/php-src"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/php-dark.svg"><img src="stack/php-light.svg" alt="PHP"></picture></a>
+  <a href="https://github.com/microsoft/TypeScript"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/typescript-dark.svg"><img src="stack/typescript-light.svg" alt="TypeScript"></picture></a>
+  <a href="https://github.com/golang/go"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/go-dark.svg"><img src="stack/go-light.svg" alt="Go"></picture></a>
+  <a href="https://savannah.gnu.org/git/?group=bash"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/bash-dark.svg"><img src="stack/bash-light.svg" alt="Bash"></picture></a>
+  <br>
+  <a href="#stack"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/label-backend-dark.svg"><img src="stack/label-backend-light.svg" alt="backend:"></picture></a>
+  <a href="https://github.com/fastapi/fastapi"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/fastapi-dark.svg"><img src="stack/fastapi-light.svg" alt="FastAPI"></picture></a>
+  <a href="https://github.com/nextcloud/app_api"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/nextcloud-appapi-dark.svg"><img src="stack/nextcloud-appapi-light.svg" alt="Nextcloud AppAPI"></picture></a>
+  <a href="https://github.com/symfony/symfony"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/symfony-dark.svg"><img src="stack/symfony-light.svg" alt="Symfony"></picture></a>
+  <a href="https://github.com/pytest-dev/pytest"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/pytest-dark.svg"><img src="stack/pytest-light.svg" alt="pytest"></picture></a>
+  <br>
+  <a href="#stack"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/label-frontend-dark.svg"><img src="stack/label-frontend-light.svg" alt="frontend:"></picture></a>
+  <a href="https://github.com/vuejs/core"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/vue-dark.svg"><img src="stack/vue-light.svg" alt="Vue"></picture></a>
+  <a href="https://github.com/sveltejs/svelte"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/svelte-dark.svg"><img src="stack/svelte-light.svg" alt="Svelte"></picture></a>
+  <a href="https://github.com/vitejs/vite"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/vite-dark.svg"><img src="stack/vite-light.svg" alt="Vite"></picture></a>
+  <a href="https://github.com/vitest-dev/vitest"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/vitest-dark.svg"><img src="stack/vitest-light.svg" alt="Vitest"></picture></a>
+  <a href="https://github.com/mrdoob/three.js"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/threejs-dark.svg"><img src="stack/threejs-light.svg" alt="three.js"></picture></a>
+  <br>
+  <a href="#stack"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/label-data-dark.svg"><img src="stack/label-data-light.svg" alt="data:"></picture></a>
+  <a href="https://github.com/postgres/postgres"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/postgresql-dark.svg"><img src="stack/postgresql-light.svg" alt="PostgreSQL"></picture></a>
+  <a href="https://github.com/sqlite/sqlite"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/sqlite-dark.svg"><img src="stack/sqlite-light.svg" alt="SQLite"></picture></a>
+  <a href="https://github.com/MariaDB/server"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/mariadb-dark.svg"><img src="stack/mariadb-light.svg" alt="MariaDB"></picture></a>
+  <a href="https://github.com/redis/redis"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/redis-dark.svg"><img src="stack/redis-light.svg" alt="Redis"></picture></a>
+  <a href="https://github.com/chroma-core/chroma"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/chromadb-dark.svg"><img src="stack/chromadb-light.svg" alt="ChromaDB"></picture></a>
+  <br>
+  <a href="#stack"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/label-local-ai-dark.svg"><img src="stack/label-local-ai-light.svg" alt="local ai:"></picture></a>
+  <a href="https://github.com/ollama/ollama"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/ollama-dark.svg"><img src="stack/ollama-light.svg" alt="Ollama"></picture></a>
+  <a href="https://github.com/microsoft/onnxruntime"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/onnx-runtime-dark.svg"><img src="stack/onnx-runtime-light.svg" alt="ONNX Runtime"></picture></a>
+  <a href="https://github.com/modelcontextprotocol/modelcontextprotocol"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/mcp-dark.svg"><img src="stack/mcp-light.svg" alt="MCP"></picture></a>
+  <a href="https://github.com/openai/whisper"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/whisper-dark.svg"><img src="stack/whisper-light.svg" alt="Whisper"></picture></a>
+  <br>
+  <a href="#stack"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/label-ops-dark.svg"><img src="stack/label-ops-light.svg" alt="ops:"></picture></a>
+  <a href="https://github.com/moby/moby"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/docker-dark.svg"><img src="stack/docker-light.svg" alt="Docker"></picture></a>
+  <a href="https://github.com/moby/swarmkit"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/swarm-dark.svg"><img src="stack/swarm-light.svg" alt="Swarm"></picture></a>
+  <a href="https://github.com/nginx/nginx"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/nginx-dark.svg"><img src="stack/nginx-light.svg" alt="Nginx"></picture></a>
+  <a href="https://codeberg.org/forgejo/forgejo"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/forgejo-dark.svg"><img src="stack/forgejo-light.svg" alt="Forgejo"></picture></a>
+  <a href="https://github.com/microsoft/playwright"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/playwright-dark.svg"><img src="stack/playwright-light.svg" alt="Playwright"></picture></a>
+</p>
