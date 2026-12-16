@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="79" height="38" viewBox="0 0 79 38" role="img" aria-label="pytest" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14">
-<rect x="2.5" y="4.5" width="74" height="29" rx="7.5" fill="#f4efe6" stroke="#d9cfbc"/>
-<text x="14.0" y="24.0" fill="#1c1917" font-weight="600" textLength="50.6" lengthAdjust="spacingAndGlyphs">pytest</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="38" viewBox="0 0 100 38" role="img" aria-label="pytest" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14">
+<rect x="2.5" y="4.5" width="95" height="29" rx="7.5" fill="#f4efe6" stroke="#d9cfbc"/>
+<path transform="translate(12 11) scale(0.6667)" fill="#57504a" d="M2.6152 0v.8867h3.8399V0zm5.0215 0v.8867h3.8418V0zm4.957 0v.8867h3.8418V0zm4.9356 0v.8867h3.8418V0zM2.4473 1.8945a.935.935 0 0 0-.9356.9356c0 .517.4185.9375.9356.9375h19.1054c.5171 0 .9356-.4204.9356-.9375a.935.935 0 0 0-.9356-.9356zm.168 2.8477V24H6.455V4.7422zm5.0214 0V20.543h3.8418V4.7422zm4.957 0V15.291h3.8497V4.7422zm4.9356 0v6.4941h3.8418V4.7422z"/>
+<text x="35.0" y="24.0" fill="#1c1917" font-weight="600" textLength="50.6" lengthAdjust="spacingAndGlyphs">pytest</text>
 </svg>
