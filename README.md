@@ -29,9 +29,6 @@ I am publishing my projects piece by piece, so this list will grow.
   <img src="stack-light.svg" alt="Tech stack. Languages: Python, PHP, TypeScript, Go, Bash. Backend: FastAPI, Nextcloud AppAPI, Symfony, pytest. Frontend: Vue, Svelte, Vite, Vitest, three.js. Data: PostgreSQL, SQLite, MariaDB, Redis, ChromaDB. Local AI: Ollama, ONNX Runtime, MCP, Whisper. Ops: Docker, Swarm, Nginx, Forgejo, Playwright.">
 </picture>
 
-This covers public and private work together. The public repositories show the Python,
-PHP, TypeScript and Vue part of it.
-
 ## Elsewhere
 
 The less technical side of me is on [Bluesky](https://bsky.app/profile/razluhk.bsky.social).
