@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="408" height="138" viewBox="0 0 408 138" role="img" aria-label="Filestead Sign" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14">
+<style>@media (prefers-reduced-motion:no-preference){.m{animation:in .45s cubic-bezier(.2,.7,.2,1) 0ms both}@keyframes in{from{opacity:0;transform:translateY(4px)}}}</style>
+<g class="m">
+<rect x="2.5" y="4.5" width="403" height="129" rx="10" fill="#f4efe6" stroke="#d9cfbc"/>
+<rect x="18" y="23" width="8" height="8" rx="1.5" fill="#e4572e"/>
+<text x="36.0" y="32.0" font-size="15" fill="#1c1917" font-weight="600" textLength="126.4" lengthAdjust="spacingAndGlyphs">Filestead Sign</text>
+<path transform="translate(380 22)" d="M0 10 10 0M2.5 0H10v7.5" fill="none" stroke="#6b645c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="18.0" y="58.0" font-size="12.5" fill="#57504a" font-weight="400" textLength="338.6" lengthAdjust="spacingAndGlyphs">Self-hosted e-signatures for Nextcloud. Place</text>
+<text x="18.0" y="76.0" font-size="12.5" fill="#57504a" font-weight="400" textLength="346.1" lengthAdjust="spacingAndGlyphs">fields by drag and drop, invite signers, get a</text>
+<text x="18.0" y="94.0" font-size="12.5" fill="#57504a" font-weight="400" textLength="165.5" lengthAdjust="spacingAndGlyphs">PAdES-sealed PDF back.</text>
+<text x="18.0" y="120.0" font-size="12" fill="#6b645c" font-weight="400" textLength="260.1" lengthAdjust="spacingAndGlyphs">Python · Vue · TypeScript · AGPL-3.0</text>
+</g>
+</svg>

@@ -1,4 +1,4 @@
-"""Write the profile README's stack and numbers as single chips, one SVG each.
+"""Write the images of the profile README: greeting, project cards, stack and numbers.
 
 GitHub shows an SVG in a README as an image: links and hover inside one file
 do not work. Each chip is therefore its own image, and the README wraps it in
@@ -12,8 +12,8 @@ Usage, from the top of the repository:
 
 "stack" is the folder of the images next to the README. Without --readme the
 HTML blocks are printed; with it they replace what stands between the marker
-comments "<!-- stack:start -->" / "<!-- stack:end -->" and "<!-- numbers:start -->" /
-"<!-- numbers:end -->". The preview shows the blocks on GitHub's light and dark
+comments "<!-- NAME:start -->" / "<!-- NAME:end -->", with NAME being hello,
+projects, stack and numbers. The preview shows the blocks on GitHub's light and dark
 page colours, at desktop and at phone width. Without --stats only the stack is
 written. The workflow "Numbers" runs both commands once a day.
 
@@ -25,6 +25,7 @@ Playwright); they get a plain pictogram drawn here, not a brand logo.
 import argparse
 import json
 import re
+import textwrap
 from collections import Counter
 from pathlib import Path
 from urllib.parse import quote
@@ -95,6 +96,44 @@ ROWS = [
     ]),
 ]
 
+HELLO = "Hi, I'm Chris"
+TYPED = "automation, local AI, self-hosted apps"
+PIXEL_R = ["11110", "10001", "10001", "11110", "10100", "10010", "10001"]
+# "text" is the short form on the card, "alt" the full sentence for readers
+# who do not see the image.
+PROJECTS = [
+    {
+        "slug": "filestead-sign", "title": "Filestead Sign", "url": GH + "Razluhk/filestead-sign",
+        "text": "Self-hosted e-signatures for Nextcloud. Place fields by drag and drop, invite signers, "
+                "get a PAdES-sealed PDF back.",
+        "tags": ["Python", "Vue", "TypeScript", "AGPL-3.0"],
+        "alt": "Filestead Sign: self-hosted e-signatures for Nextcloud. Place signature fields by drag and drop, "
+               "invite internal and external signers, get a PAdES-sealed PDF back next to the original. "
+               "Python, Vue and TypeScript, AGPL-3.0.",
+    },
+    {
+        "slug": "filestead-invoices", "title": "Filestead Invoices", "url": GH + "Razluhk/filestead-invoices",
+        "text": "Shows received e-invoices (XRechnung, hybrid PDFs) in readable form, right in Nextcloud Files.",
+        "tags": ["PHP", "AGPL-3.0"],
+        "alt": "Filestead Invoices: shows received e-invoices (XRechnung in UBL and CII, hybrid PDFs with an "
+               "embedded invoice) in readable form, right in Nextcloud Files. PHP, AGPL-3.0.",
+    },
+    {
+        "slug": "filestead-reader", "title": "Filestead Reader", "url": GH + "Razluhk/filestead-reader",
+        "text": "A reading view for Markdown and HTML files in Nextcloud, rendered on the server and shown "
+                "without scripts.",
+        "tags": ["PHP", "AGPL-3.0"],
+        "alt": "Filestead Reader: a reading view for Markdown and HTML files in Nextcloud, rendered on the "
+               "server and shown without scripts. PHP, AGPL-3.0.",
+    },
+    {
+        "slug": "svelteplugin", "title": "Notepad++ Svelte Support", "url": GH + "Razluhk/svelteplugin",
+        "text": "Syntax highlighting and autocomplete for Svelte 5 in Notepad++.",
+        "tags": ["Svelte 5", "MIT"],
+        "alt": "Notepad++ Svelte Support: syntax highlighting and autocomplete for Svelte 5 in Notepad++. MIT.",
+    },
+]
+
 # "page" is GitHub's own background; the chips sit on it without a card.
 # "ramp" colours the language bar by rank: the accent first, then fading greys.
 THEMES = {
@@ -127,6 +166,13 @@ BAR_W = 500
 BAR_H = 10
 LANGUAGES = 4  # named in the bar, the rest is "other"
 STEP = 30  # milliseconds between two chips coming in
+MONO = 0.602  # advance of one monospace glyph, as a share of the font size
+CARD_W = 408  # two fit side by side in the profile README, 831 to 846 px wide on a desktop
+CARD_H = 130
+CARD_PAD = 16
+CARD_TEXT = 12.5
+CARD_CHARS = int((CARD_W - MX * 2 - CARD_PAD * 2) / (CARD_TEXT * MONO))
+CARD_STEP = 80
 FAMILY = "ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace"
 BASE = MY + CHIP_H / 2 + FONT * 0.36
 EASE = "cubic-bezier(.2,.7,.2,1)"
@@ -148,15 +194,23 @@ def text(x: float, value: str, fill: str, weight: int) -> str:
     )
 
 
+def line(x: float, y: float, value: str, fill: str, weight: int, size: float) -> str:
+    """Like text(), for the sizes and baselines the chips do not use."""
+    return (
+        f'<text x="{x:.1f}" y="{y:.1f}" font-size="{size:g}" fill="{fill}" font-weight="{weight}" '
+        f'textLength="{len(value) * size * MONO:.1f}" lengthAdjust="spacingAndGlyphs">{esc(value)}</text>'
+    )
+
+
 def rise(delay: int) -> str:
     """Entrance of a chip: it fades in and settles from a few pixels below."""
     return f".m{{animation:in .45s {EASE} {delay}ms both}}@keyframes in{{from{{opacity:0;transform:translateY(4px)}}}}"
 
 
-def svg(width: float, name: str, body: list[str], css: str = "") -> str:
+def svg(width: float, name: str, body: list[str], css: str = "", height: int = IMG_H) -> str:
     w = f"{width:.0f}"
     head = (
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{IMG_H}" viewBox="0 0 {w} {IMG_H}" '
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{height}" viewBox="0 0 {w} {height}" '
         f'role="img" aria-label="{esc(name)}" font-family="{FAMILY}" font-size="{FONT}">'
     )
     # Without the media query nothing moves: the file then shows its final state.
@@ -246,6 +300,65 @@ def label(name: str, theme: dict, delay: int) -> str:
     ], rise(delay))
 
 
+def hello(theme: dict) -> str:
+    """The greeting: a pixel R, the name, and a line that types itself once."""
+    cell, step, top = 8, 10, 12
+    body, n = [], 0
+    for r, row in enumerate(PIXEL_R):
+        for c, bit in enumerate(row):
+            if bit == "1":
+                fill = ACCENT if (r, c) == (6, 4) else theme["text"]
+                body.append(
+                    f'<rect class="p" style="animation-delay:{n * 18}ms" x="{MX + c * step}" y="{top + r * step}" '
+                    f'width="{cell}" height="{cell}" rx="1.5" fill="{fill}"/>'
+                )
+                n += 1
+    x = MX + 5 * step + 18
+    size = 15
+    typed_x = x + 2 * size * MONO
+    width = len(TYPED) * size * MONO
+    body += [
+        line(x, top + 30, HELLO, theme["text"], 700, 30),
+        line(x, top + 62, ">", ACCENT, 700, size),
+        f'<clipPath id="t"><rect class="t" x="{typed_x:.1f}" y="{top + 46}" width="{width:.1f}" height="22"/></clipPath>',
+        f'<g clip-path="url(#t)">{line(typed_x, top + 62, TYPED, theme["label"], 400, size)}</g>',
+        f'<rect class="k" x="{typed_x + width + 4:.1f}" y="{top + 49}" width="8" height="16" rx="1" fill="{ACCENT}"/>',
+    ]
+    typing = f"1.3s steps({len(TYPED)}) .6s both"
+    css = (
+        f".p{{transform-box:fill-box;transform-origin:center;animation:pop .3s {EASE} both}}"
+        "@keyframes pop{from{opacity:0;transform:scale(.4)}}"
+        f".t{{transform-box:fill-box;transform-origin:left center;animation:type {typing}}}"
+        "@keyframes type{from{transform:scaleX(0)}}"
+        # The cursor runs ahead of the text, then blinks a few times and stays.
+        f".k{{animation:run {typing},blink 1s steps(1) 2s 4}}"
+        f"@keyframes run{{from{{transform:translateX(-{width:.1f}px)}}}}@keyframes blink{{50%{{opacity:0}}}}"
+    )
+    return svg(typed_x + width + 4 + 8 + MX, HELLO, body, css, top + 7 * step + 10)
+
+
+def card(project: dict, theme: dict, delay: int) -> str:
+    """A project: title, up to three lines of text, tags."""
+    inner = CARD_W - MX * 2
+    left = MX + CARD_PAD
+    rows = textwrap.wrap(project["text"], CARD_CHARS)
+    if len(rows) > 3:
+        raise SystemExit(f'{project["title"]}: the card text needs {len(rows)} lines, three fit')
+    body = [
+        f'<rect x="{MX + 0.5}" y="{MY + 0.5}" width="{inner - 1}" height="{CARD_H - 1}" rx="10" '
+        f'fill="{theme["chip"]}" stroke="{theme["edge"]}"/>',
+        f'<rect x="{left}" y="{MY + 19}" width="8" height="8" rx="1.5" fill="{ACCENT}"/>',
+        line(left + 18, MY + 28, project["title"], theme["text"], 600, 15),
+        # arrow to the top right: the card leads somewhere
+        f'<path transform="translate({MX + inner - CARD_PAD - 10} {MY + 18})" d="M0 10 10 0M2.5 0H10v7.5" fill="none" '
+        f'stroke="{theme["label"]}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>',
+    ]
+    for i, row in enumerate(rows):
+        body.append(line(left, MY + 54 + i * 18, row, theme["logo"], 400, CARD_TEXT))
+    body.append(line(left, MY + CARD_H - 14, " \u00b7 ".join(project["tags"]), theme["label"], 400, 12))
+    return svg(CARD_W, project["title"], body, rise(delay), CARD_H + MY * 2)
+
+
 def numbers(stats: dict, login: str) -> dict:
     """What the numbers block shows, worked out from the GraphQL answer."""
     data = stats["data"]
@@ -285,7 +398,9 @@ def write_files(out: Path, shown: dict | None) -> int:
         for old in [*out.glob("figure-*.svg"), *out.glob("code-*.svg")]:
             old.unlink()
     for theme_name, theme in THEMES.items():
-        files: dict[str, str] = {}
+        files: dict[str, str] = {"hello": hello(theme)}
+        for i, project in enumerate(PROJECTS):
+            files[f'project-{project["slug"]}'] = card(project, theme, i * CARD_STEP)
         delay = 0
         for row, items in ROWS:
             files[f"label-{slug(row)}"] = label(row, theme, delay)
@@ -326,6 +441,19 @@ def picture(file: str, alt: str, folder: str, only: str | None = None) -> str:
 
 def linked(url: str, inner: str) -> str:
     return f'  <a href="{esc(url)}">{inner}</a>'
+
+
+def hello_block(folder: str, only: str | None = None) -> str:
+    # Stays the page's first heading; the alt text is what a screen reader says.
+    return f'<h1><a href="#projects">{picture("hello", HELLO, folder, only)}</a></h1>'
+
+
+def projects_block(folder: str, only: str | None = None) -> str:
+    lines = ["<p>"]
+    for project in PROJECTS:
+        lines.append(linked(project["url"], picture(f'project-{project["slug"]}', project["alt"], folder, only)))
+    lines.append("</p>")
+    return "\n".join(lines)
 
 
 def stack_block(folder: str, only: str | None = None) -> str:
@@ -375,8 +503,9 @@ def contrast(a: str, b: str) -> float:
 
 def preview(folder: str, shown: dict | None) -> str:
     css = (
-        "body{margin:0;font:16px/1.5 -apple-system,'Segoe UI',Helvetica,Arial,sans-serif}"
-        "section{padding:24px}div{padding:16px 24px;box-sizing:border-box}"
+        "body{margin:0;font:14px/1.5 -apple-system,'Segoe UI',Helvetica,Arial,sans-serif}"
+        "section{padding:24px}div{padding:16px 24px}"
+        "h1{font-size:32px;margin:0 0 16px;padding-bottom:.3em;border-bottom:1px solid #8884}"
         "h2{font-size:24px;font-weight:600;margin:24px 0 16px;padding-bottom:.3em;border-bottom:1px solid #8884}"
         "p{margin:0 0 16px}img{max-width:100%;vertical-align:baseline;border:0}a{text-decoration:none}"
     )
@@ -384,7 +513,13 @@ def preview(folder: str, shown: dict | None) -> str:
     for name, theme in THEMES.items():
         ink = "#1f2328" if name == "light" else "#f0f6fc"
         for width in (846, 343):
-            inner = f"<h2>Stack</h2>\n{stack_block(folder, name)}"
+            inner = (
+                f"{hello_block(folder, name)}\n<p>I turn current technology into tools that save people time: "
+                "automation, local AI and self-hosted apps. I design the systems, make the decisions and stay "
+                "close to the result.</p>\n"
+                f'<h2 id="projects">Projects</h2>\n{projects_block(folder, name)}\n'
+                f"<h2>Stack</h2>\n{stack_block(folder, name)}"
+            )
             if shown:
                 inner += f"\n<h2>In numbers</h2>\n{numbers_block(shown, folder, name)}"
             parts.append(
@@ -427,7 +562,11 @@ def main() -> None:
               "|", ", ".join(f"{n} {s}" for n, s, _, _ in shown["languages"]))
     if args.preview:
         args.preview.write_text(preview(args.out.name, shown), encoding="utf-8", newline="\n")
-    blocks = {"stack": stack_block(args.out.name)}
+    blocks = {
+        "hello": hello_block(args.out.name),
+        "projects": projects_block(args.out.name),
+        "stack": stack_block(args.out.name),
+    }
     if shown:
         blocks["numbers"] = numbers_block(shown, args.out.name)
     if args.readme:

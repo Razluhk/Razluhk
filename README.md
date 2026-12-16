@@ -1,4 +1,6 @@
-# Hi, I'm Chris
+<!-- hello:start -->
+<h1><a href="#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/hello-dark.svg"><img src="stack/hello-light.svg" alt="Hi, I'm Chris"></picture></a></h1>
+<!-- hello:end -->
 
 I turn current technology into tools that save people time: automation, local AI and
 self-hosted apps. I design the systems, make the decisions and stay close to the result:
@@ -7,18 +9,14 @@ it ships stays my call.
 
 ## Projects
 
-- **[Filestead Sign](https://github.com/Razluhk/filestead-sign)**: self-hosted e-signatures for
-  Nextcloud. Place signature fields by drag and drop, invite internal and external
-  signers, get a PAdES-sealed PDF back next to the original. Python, Vue and TypeScript,
-  AGPL-3.0.
-- **[Filestead Invoices](https://github.com/Razluhk/filestead-invoices)**: shows received
-  e-invoices (XRechnung in UBL and CII, hybrid PDFs with an embedded invoice) in readable
-  form, right in Nextcloud Files. PHP, AGPL-3.0.
-- **[Filestead Reader](https://github.com/Razluhk/filestead-reader)**: a reading view
-  for Markdown and HTML files in Nextcloud, rendered on the server and shown without
-  scripts. PHP, AGPL-3.0.
-- **[Notepad++ Svelte Support](https://github.com/Razluhk/svelteplugin)**: syntax
-  highlighting and autocomplete for Svelte 5 in Notepad++. MIT.
+<!-- projects:start -->
+<p>
+  <a href="https://github.com/Razluhk/filestead-sign"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/project-filestead-sign-dark.svg"><img src="stack/project-filestead-sign-light.svg" alt="Filestead Sign: self-hosted e-signatures for Nextcloud. Place signature fields by drag and drop, invite internal and external signers, get a PAdES-sealed PDF back next to the original. Python, Vue and TypeScript, AGPL-3.0."></picture></a>
+  <a href="https://github.com/Razluhk/filestead-invoices"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/project-filestead-invoices-dark.svg"><img src="stack/project-filestead-invoices-light.svg" alt="Filestead Invoices: shows received e-invoices (XRechnung in UBL and CII, hybrid PDFs with an embedded invoice) in readable form, right in Nextcloud Files. PHP, AGPL-3.0."></picture></a>
+  <a href="https://github.com/Razluhk/filestead-reader"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/project-filestead-reader-dark.svg"><img src="stack/project-filestead-reader-light.svg" alt="Filestead Reader: a reading view for Markdown and HTML files in Nextcloud, rendered on the server and shown without scripts. PHP, AGPL-3.0."></picture></a>
+  <a href="https://github.com/Razluhk/svelteplugin"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/project-svelteplugin-dark.svg"><img src="stack/project-svelteplugin-light.svg" alt="Notepad++ Svelte Support: syntax highlighting and autocomplete for Svelte 5 in Notepad++. MIT."></picture></a>
+</p>
+<!-- projects:end -->
 
 I am publishing my projects piece by piece, so this list will grow.
 
