@@ -23,6 +23,7 @@ their owners. Three technologies have no logo there (ChromaDB, Whisper,
 Playwright); they get a plain pictogram drawn here, not a brand logo.
 """
 import argparse
+import hashlib
 import json
 import re
 import textwrap
@@ -390,6 +391,10 @@ def numbers(stats: dict, login: str) -> dict:
     return {"figures": figures, "languages": languages}
 
 
+# Content stamp of every image written in this run, by file name without ".svg".
+STAMPS: dict[str, str] = {}
+
+
 def write_files(out: Path, shown: dict | None) -> int:
     """Write every image for both themes, return how many."""
     count = 0
@@ -419,23 +424,48 @@ def write_files(out: Path, shown: dict | None) -> int:
                 files[f"code-{i + 1}"] = legend(name, share, theme["ramp"][i], theme, delay)
                 delay += STEP
         for name, content in files.items():
-            (out / f"{name}-{theme_name}.svg").write_text(content, encoding="utf-8", newline="\n")
+            put_image(out, f"{name}-{theme_name}", content)
         count += len(files)
     if shown:
-        (out / "spacer.svg").write_text(
+        put_image(
+            out, "spacer",
             f'<svg xmlns="http://www.w3.org/2000/svg" width="{LABEL_W}" height="{IMG_H}" viewBox="0 0 {LABEL_W} {IMG_H}"/>\n',
-            encoding="utf-8", newline="\n",
         )
         count += 1
     return count
 
 
+def put_image(out: Path, name: str, content: str) -> None:
+    """Write one image under a name that carries a stamp of its content.
+
+    Earlier forms of the same image are removed, so the folder holds one file
+    per image.
+    """
+    stamp = hashlib.sha256(content.encode("utf-8")).hexdigest()[:8]
+    for old in [out / f"{name}.svg", *out.glob(f"{name}-{'[0-9a-f]' * 8}.svg")]:
+        if old.name != f"{name}-{stamp}.svg":
+            old.unlink(missing_ok=True)
+    (out / f"{name}-{stamp}.svg").write_text(content, encoding="utf-8", newline="\n")
+    STAMPS[name] = stamp
+
+
+def src(folder: str, name: str) -> str:
+    """Address of an image written in this run.
+
+    GitHub serves raw files with a cache time of five minutes and browsers keep
+    images longer still, so a changed image under the same address can show in
+    its old form. The stamp of its content is therefore part of the file name.
+    A query string would not do: GitHub's redirect to the raw file drops it.
+    """
+    return f"{folder}/{name}-{STAMPS[name]}.svg"
+
+
 def picture(file: str, alt: str, folder: str, only: str | None = None) -> str:
     if only:
-        return f'<img src="{folder}/{file}-{only}.svg" alt="{esc(alt)}">'
+        return f'<img src="{src(folder, f"{file}-{only}")}" alt="{esc(alt)}">'
     return (
-        f'<picture><source media="(prefers-color-scheme: dark)" srcset="{folder}/{file}-dark.svg">'
-        f'<img src="{folder}/{file}-light.svg" alt="{esc(alt)}"></picture>'
+        f'<picture><source media="(prefers-color-scheme: dark)" srcset="{src(folder, f"{file}-dark")}">'
+        f'<img src="{src(folder, f"{file}-light")}" alt="{esc(alt)}"></picture>'
     )
 
 
@@ -482,7 +512,7 @@ def numbers_block(shown: dict, folder: str, only: str | None = None) -> str:
             linked(here, picture("label-code", "code:", folder, only)),
             linked(repos, picture("code-bar", "Public code by language", folder, only)),
             "  <br>",
-            linked(here, f'<img src="{folder}/spacer.svg" alt="">'),
+            linked(here, f'<img src="{src(folder, "spacer")}" alt="">'),
         ]
         for i, (name, share, _, url) in enumerate(shown["languages"]):
             lines.append(linked(url, picture(f"code-{i + 1}", f"{name} {share}", folder, only)))
