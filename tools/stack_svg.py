@@ -113,10 +113,10 @@ PROJECTS = [
                "Python, Vue and TypeScript, AGPL-3.0.",
     },
     {
-        "slug": "filestead-invoices", "title": "Filestead Invoices", "url": GH + "Razluhk/filestead-invoices",
+        "slug": "billuminate", "title": "Billuminate", "url": GH + "Razluhk/billuminate",
         "text": "Shows received e-invoices (XRechnung, hybrid PDFs) in readable form, right in Nextcloud Files.",
         "tags": ["PHP", "AGPL-3.0"],
-        "alt": "Filestead Invoices: shows received e-invoices (XRechnung in UBL and CII, hybrid PDFs with an "
+        "alt": "Billuminate: shows received e-invoices (XRechnung in UBL and CII, hybrid PDFs with an "
                "embedded invoice) in readable form, right in Nextcloud Files. PHP, AGPL-3.0.",
     },
     {
@@ -432,6 +432,12 @@ def write_files(out: Path, shown: dict | None) -> int:
             f'<svg xmlns="http://www.w3.org/2000/svg" width="{LABEL_W}" height="{IMG_H}" viewBox="0 0 {LABEL_W} {IMG_H}"/>\n',
         )
         count += 1
+        # A full run wrote every image the README uses: whatever else is in
+        # the folder belongs to a chip or card that is gone.
+        current = {f"{name}-{stamp}.svg" for name, stamp in STAMPS.items()}
+        for old in out.glob("*.svg"):
+            if old.name not in current:
+                old.unlink()
     return count
 
 

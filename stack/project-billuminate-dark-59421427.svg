@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="408" height="138" viewBox="0 0 408 138" role="img" aria-label="Filestead Invoices" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14">
+<svg xmlns="http://www.w3.org/2000/svg" width="408" height="138" viewBox="0 0 408 138" role="img" aria-label="Billuminate" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14">
 <style>@media (prefers-reduced-motion:no-preference){.m{animation:in .45s cubic-bezier(.2,.7,.2,1) 80ms both}@keyframes in{from{opacity:0;transform:translateY(4px)}}}</style>
 <g class="m">
 <rect x="2.5" y="4.5" width="403" height="129" rx="10" fill="#26221f" stroke="#4a443e"/>
 <rect x="18" y="23" width="8" height="8" rx="1.5" fill="#e4572e"/>
-<text x="36.0" y="32.0" font-size="15" fill="#f4efe6" font-weight="600" textLength="162.5" lengthAdjust="spacingAndGlyphs">Filestead Invoices</text>
+<text x="36.0" y="32.0" font-size="15" fill="#f4efe6" font-weight="600" textLength="99.3" lengthAdjust="spacingAndGlyphs">Billuminate</text>
 <path transform="translate(380 22)" d="M0 10 10 0M2.5 0H10v7.5" fill="none" stroke="#a8a29e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="18.0" y="58.0" font-size="12.5" fill="#c2bbb2" font-weight="400" textLength="331.1" lengthAdjust="spacingAndGlyphs">Shows received e-invoices (XRechnung, hybrid</text>
 <text x="18.0" y="76.0" font-size="12.5" fill="#c2bbb2" font-weight="400" textLength="368.7" lengthAdjust="spacingAndGlyphs">PDFs) in readable form, right in Nextcloud Files.</text>
