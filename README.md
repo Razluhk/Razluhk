@@ -1,7 +1,9 @@
 # Hi, I'm Chris
 
 I turn current technology into tools that save people time: automation, local AI and
-self-hosted apps.
+self-hosted apps. I design the systems, make the decisions and stay close to the result:
+AI coding agents do a lot of the typing, but what gets built, how it is checked and when
+it ships stays my call.
 
 ## Projects
 
@@ -18,18 +20,7 @@ self-hosted apps.
 - **[Notepad++ Svelte Support](https://github.com/Razluhk/svelteplugin)**: syntax
   highlighting and autocomplete for Svelte 5 in Notepad++. MIT.
 
-These are the parts that stand on their own. The larger share of my work is not public:
-I build and run a self-hosted Nextcloud platform for small businesses, with provisioning,
-staged updates and a catalog of apps on top, plus the local AI and automation that go
-with it.
-
-## How I work
-
-I design the system, make the decisions and stay close to the result. AI coding agents do
-a lot of the typing, but what gets built, how it is checked and when it ships is my call.
-I decide before code is written, try the result myself on a real instance instead of
-trusting green tests, and fix a bug where it starts. Releases are manual steps of mine, and
-customer data and secrets stay out of every prompt.
+I am publishing my projects piece by piece, so this list will grow.
 
 ## Stack
 
