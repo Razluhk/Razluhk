@@ -129,9 +129,11 @@ PROJECTS = [
     },
     {
         "slug": "svelteplugin", "title": "Notepad++ Svelte Support", "url": GH + "Razluhk/svelteplugin",
-        "text": "Syntax highlighting and autocomplete for Svelte 5 in Notepad++.",
-        "tags": ["Svelte 5", "MIT"],
-        "alt": "Notepad++ Svelte Support: syntax highlighting and autocomplete for Svelte 5 in Notepad++. MIT.",
+        "text": "A Notepad++ plugin for Svelte 5 that colors markup, script and style by their own rules, "
+                "plus a UDL with autocomplete.",
+        "tags": ["C++", "Svelte 5", "MIT"],
+        "alt": "Notepad++ Svelte Support: a Notepad++ plugin for Svelte 5 that colors markup, script and "
+               "style by their own rules, light and dark, plus a UDL with autocomplete. C++, MIT.",
     },
 ]
 

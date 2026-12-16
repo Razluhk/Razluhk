@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="92" height="38" viewBox="0 0 92 38" role="img" aria-label="CSS 6%" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14">
-<style>@media (prefers-reduced-motion:no-preference){.m{animation:in .45s cubic-bezier(.2,.7,.2,1) 150ms both}@keyframes in{from{opacity:0;transform:translateY(4px)}}}</style>
+<style>@media (prefers-reduced-motion:no-preference){.m{animation:in .45s cubic-bezier(.2,.7,.2,1) 180ms both}@keyframes in{from{opacity:0;transform:translateY(4px)}}}</style>
 <g class="m">
 <rect x="2.5" y="4.5" width="87" height="29" rx="7.5" fill="#f4efe6" stroke="#d9cfbc"/>
-<rect x="12" y="15" width="8" height="8" rx="2" fill="#8a8177"/>
+<rect x="12" y="15" width="8" height="8" rx="2" fill="#b5ab9e"/>
 <text x="27.0" y="24.0" fill="#1c1917" font-weight="600" textLength="25.3" lengthAdjust="spacingAndGlyphs">CSS</text>
 <text x="60.7" y="24.0" fill="#57504a" font-weight="400" textLength="16.9" lengthAdjust="spacingAndGlyphs">6%</text>
 </g>
