@@ -27,27 +27,9 @@ with it.
 
 I design the system, make the decisions and stay close to the result. AI coding agents do
 a lot of the typing, but what gets built, how it is checked and when it ships is my call.
-
-- **I decide before code is written.** Every choice with consequences goes on a decision
-  sheet with numbered options. I pick one, the answer is recorded and the code follows it.
-- **I look at the result myself.** I use what was built the way a user would, read what
-  changed and send it back when it misses the point. Green tests are where my own check
-  starts, not where it ends.
-- **I steer early.** When a direction turns out wrong, I stop it and change course instead
-  of polishing it. A small solution that really solves the problem beats a large one.
-- **Tests are the spec.** Code changes until the tests pass. Tests are never weakened to
-  get there, and no mock silently stands in for a real service.
-- **Done means measured.** A change counts once it has run on a real instance: a full
-  Nextcloud in Docker, browser checks in Chromium, Firefox and WebKit, then staging before
-  production.
-- **Root causes, not retries.** A bug is fixed where it starts. Wrapping it in a retry or
-  swallowing the error does not count as a fix.
-- **Nothing ships on its own.** Publishing, releases and deployments are manual steps of
-  mine, and hooks make sure no tool can take them for me.
-- **Private data stays private.** Customer data and personal content never go into an AI
-  prompt, and secrets are redacted before anything is stored or shared.
-- **Lessons are kept.** Decisions, mistakes and the reasons behind them are written down
-  and carried forward, so the same error is not paid for twice.
+I decide before code is written, try the result myself on a real instance instead of
+trusting green tests, and fix a bug where it starts. Releases are manual steps of mine, and
+customer data and secrets stay out of every prompt.
 
 ## Stack
 
