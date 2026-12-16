@@ -97,7 +97,7 @@ ROWS = [
 ]
 
 HELLO = "Hi, I'm Chris"
-TYPED = "automation, local AI, self-hosted apps"
+TYPED = "automation, local AI, self-hosted apps, small utilities"
 PIXEL_R = ["11110", "10001", "10001", "11110", "10100", "10010", "10001"]
 # "text" is the short form on the card, "alt" the full sentence for readers
 # who do not see the image.
@@ -515,7 +515,7 @@ def preview(folder: str, shown: dict | None) -> str:
         for width in (846, 343):
             inner = (
                 f"{hello_block(folder, name)}\n<p>I turn current technology into tools that save people time: "
-                "automation, local AI and self-hosted apps. I design the systems, make the decisions and stay "
+                "automation, local AI, self-hosted apps and small utilities. I design the systems, make the decisions and stay "
                 "close to the result.</p>\n"
                 f'<h2 id="projects">Projects</h2>\n{projects_block(folder, name)}\n'
                 f"<h2>Stack</h2>\n{stack_block(folder, name)}"

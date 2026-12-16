@@ -2,10 +2,10 @@
 <h1><a href="#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/hello-dark.svg"><img src="stack/hello-light.svg" alt="Hi, I'm Chris"></picture></a></h1>
 <!-- hello:end -->
 
-I turn current technology into tools that save people time: automation, local AI and
-self-hosted apps. I design the systems, make the decisions and stay close to the result:
-AI coding agents do a lot of the typing, but what gets built, how it is checked and when
-it ships stays my call.
+I turn current technology into tools that save people time: automation, local AI,
+self-hosted apps and small utilities. I design the systems, make the decisions and stay
+close to the result: AI coding agents do a lot of the typing, but what gets built, how it
+is checked and when it ships stays my call.
 
 ## Projects
 

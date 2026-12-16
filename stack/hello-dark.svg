@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="445" height="92" viewBox="0 0 445 92" role="img" aria-label="Hi, I'm Chris" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14">
-<style>@media (prefers-reduced-motion:no-preference){.p{transform-box:fill-box;transform-origin:center;animation:pop .3s cubic-bezier(.2,.7,.2,1) both}@keyframes pop{from{opacity:0;transform:scale(.4)}}.t{transform-box:fill-box;transform-origin:left center;animation:type 1.3s steps(38) .6s both}@keyframes type{from{transform:scaleX(0)}}.k{animation:run 1.3s steps(38) .6s both,blink 1s steps(1) 2s 4}@keyframes run{from{transform:translateX(-343.1px)}}@keyframes blink{50%{opacity:0}}}</style>
+<svg xmlns="http://www.w3.org/2000/svg" width="599" height="92" viewBox="0 0 599 92" role="img" aria-label="Hi, I'm Chris" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14">
+<style>@media (prefers-reduced-motion:no-preference){.p{transform-box:fill-box;transform-origin:center;animation:pop .3s cubic-bezier(.2,.7,.2,1) both}@keyframes pop{from{opacity:0;transform:scale(.4)}}.t{transform-box:fill-box;transform-origin:left center;animation:type 1.3s steps(55) .6s both}@keyframes type{from{transform:scaleX(0)}}.k{animation:run 1.3s steps(55) .6s both,blink 1s steps(1) 2s 4}@keyframes run{from{transform:translateX(-496.6px)}}@keyframes blink{50%{opacity:0}}}</style>
 <g class="m">
 <rect class="p" style="animation-delay:0ms" x="2" y="12" width="8" height="8" rx="1.5" fill="#f4efe6"/>
 <rect class="p" style="animation-delay:18ms" x="12" y="12" width="8" height="8" rx="1.5" fill="#f4efe6"/>
@@ -21,8 +21,8 @@
 <rect class="p" style="animation-delay:306ms" x="42" y="72" width="8" height="8" rx="1.5" fill="#e4572e"/>
 <text x="70.0" y="42.0" font-size="30" fill="#f4efe6" font-weight="700" textLength="234.8" lengthAdjust="spacingAndGlyphs">Hi, I'm Chris</text>
 <text x="70.0" y="74.0" font-size="15" fill="#e4572e" font-weight="700" textLength="9.0" lengthAdjust="spacingAndGlyphs">&gt;</text>
-<clipPath id="t"><rect class="t" x="88.1" y="58" width="343.1" height="22"/></clipPath>
-<g clip-path="url(#t)"><text x="88.1" y="74.0" font-size="15" fill="#a8a29e" font-weight="400" textLength="343.1" lengthAdjust="spacingAndGlyphs">automation, local AI, self-hosted apps</text></g>
-<rect class="k" x="435.2" y="61" width="8" height="16" rx="1" fill="#e4572e"/>
+<clipPath id="t"><rect class="t" x="88.1" y="58" width="496.6" height="22"/></clipPath>
+<g clip-path="url(#t)"><text x="88.1" y="74.0" font-size="15" fill="#a8a29e" font-weight="400" textLength="496.6" lengthAdjust="spacingAndGlyphs">automation, local AI, self-hosted apps, small utilities</text></g>
+<rect class="k" x="588.7" y="61" width="8" height="16" rx="1" fill="#e4572e"/>
 </g>
 </svg>
