@@ -1,5 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="133" height="38" viewBox="0 0 133 38" role="img" aria-label="Playwright" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14">
+<style>@media (prefers-reduced-motion:no-preference){.m{animation:in .45s cubic-bezier(.2,.7,.2,1) 810ms both}@keyframes in{from{opacity:0;transform:translateY(4px)}}}</style>
+<g class="m">
 <rect x="2.5" y="4.5" width="128" height="29" rx="7.5" fill="#f4efe6" stroke="#d9cfbc"/>
 <path transform="translate(12 11) scale(0.6667)" fill="#57504a" fill-rule="evenodd" d="M4 3h16a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM4 8v11h16V8zM10 10.2l5.4 3.3-5.4 3.3z"/>
 <text x="35.0" y="24.0" fill="#1c1917" font-weight="600" textLength="84.3" lengthAdjust="spacingAndGlyphs">Playwright</text>
+</g>
 </svg>

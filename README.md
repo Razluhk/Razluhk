@@ -24,6 +24,7 @@ I am publishing my projects piece by piece, so this list will grow.
 
 ## Stack
 
+<!-- stack:start -->
 <p>
   <a href="#stack"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/label-languages-dark.svg"><img src="stack/label-languages-light.svg" alt="languages:"></picture></a>
   <a href="https://github.com/python/cpython"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/python-dark.svg"><img src="stack/python-light.svg" alt="Python"></picture></a>
@@ -65,3 +66,25 @@ I am publishing my projects piece by piece, so this list will grow.
   <a href="https://codeberg.org/forgejo/forgejo"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/forgejo-dark.svg"><img src="stack/forgejo-light.svg" alt="Forgejo"></picture></a>
   <a href="https://github.com/microsoft/playwright"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/playwright-dark.svg"><img src="stack/playwright-light.svg" alt="Playwright"></picture></a>
 </p>
+<!-- stack:end -->
+
+## In numbers
+
+<!-- numbers:start -->
+<p>
+  <a href="#in-numbers"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/label-github-dark.svg"><img src="stack/label-github-light.svg" alt="github:"></picture></a>
+  <a href="https://github.com/Razluhk?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/figure-1-dark.svg"><img src="stack/figure-1-light.svg" alt="4 projects"></picture></a>
+  <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20is%3Apublic%20author%3ARazluhk%20-user%3ARazluhk"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/figure-2-dark.svg"><img src="stack/figure-2-light.svg" alt="3 upstream PRs"></picture></a>
+  <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20is%3Apublic%20author%3ARazluhk%20-user%3ARazluhk%20is%3Amerged"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/figure-3-dark.svg"><img src="stack/figure-3-light.svg" alt="1 merged"></picture></a>
+  <br>
+  <a href="#in-numbers"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/label-code-dark.svg"><img src="stack/label-code-light.svg" alt="code:"></picture></a>
+  <a href="https://github.com/Razluhk?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/code-bar-dark.svg"><img src="stack/code-bar-light.svg" alt="Public code by language"></picture></a>
+  <br>
+  <a href="#in-numbers"><img src="stack/spacer.svg" alt=""></a>
+  <a href="https://github.com/Razluhk?tab=repositories&amp;language=php"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/code-1-dark.svg"><img src="stack/code-1-light.svg" alt="PHP 65%"></picture></a>
+  <a href="https://github.com/Razluhk?tab=repositories&amp;language=python"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/code-2-dark.svg"><img src="stack/code-2-light.svg" alt="Python 18%"></picture></a>
+  <a href="https://github.com/Razluhk?tab=repositories&amp;language=css"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/code-3-dark.svg"><img src="stack/code-3-light.svg" alt="CSS 6%"></picture></a>
+  <a href="https://github.com/Razluhk?tab=repositories&amp;language=javascript"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/code-4-dark.svg"><img src="stack/code-4-light.svg" alt="JavaScript 5%"></picture></a>
+  <a href="https://github.com/Razluhk?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/code-5-dark.svg"><img src="stack/code-5-light.svg" alt="other 7%"></picture></a>
+</p>
+<!-- numbers:end -->
