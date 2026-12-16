@@ -85,6 +85,6 @@ I am publishing my projects piece by piece, so this list will grow.
   <a href="https://github.com/Razluhk?tab=repositories&amp;language=python"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/code-2-dark.svg"><img src="stack/code-2-light.svg" alt="Python 18%"></picture></a>
   <a href="https://github.com/Razluhk?tab=repositories&amp;language=css"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/code-3-dark.svg"><img src="stack/code-3-light.svg" alt="CSS 6%"></picture></a>
   <a href="https://github.com/Razluhk?tab=repositories&amp;language=javascript"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/code-4-dark.svg"><img src="stack/code-4-light.svg" alt="JavaScript 5%"></picture></a>
-  <a href="https://github.com/Razluhk?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/code-5-dark.svg"><img src="stack/code-5-light.svg" alt="other 7%"></picture></a>
+  <a href="https://github.com/Razluhk?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/code-5-dark.svg"><img src="stack/code-5-light.svg" alt="other 6%"></picture></a>
 </p>
 <!-- numbers:end -->

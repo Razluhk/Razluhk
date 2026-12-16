@@ -1,0 +1,47 @@
+name: Numbers
+
+# Rewrites the numbers in the profile README from GitHub's API, once a day.
+# It commits only when a shown number has changed.
+
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: numbers
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      LOGIN: ${{ github.repository_owner }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Read the numbers
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash tools/numbers.sh "$LOGIN" "$RUNNER_TEMP/stats.json"
+
+      - name: Write images and README
+        run: >-
+          python3 -I -X utf8 tools/stack_svg.py stack
+          --stats "$RUNNER_TEMP/stats.json" --login "$LOGIN" --readme README.md
+
+      - name: Commit if a number changed
+        run: |
+          git add -A README.md stack
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update the numbers"
+          git push
