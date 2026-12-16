@@ -72,7 +72,7 @@ I am publishing my projects piece by piece, so this list will grow.
 <p>
   <a href="#in-numbers"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/label-github-dark-affba688.svg"><img src="stack/label-github-light-e9780abe.svg" alt="github:"></picture></a>
   <a href="https://github.com/Razluhk?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/figure-1-dark-01df21f6.svg"><img src="stack/figure-1-light-5c823b02.svg" alt="4 projects"></picture></a>
-  <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20is%3Apublic%20author%3ARazluhk%20-user%3ARazluhk"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/figure-2-dark-aab06641.svg"><img src="stack/figure-2-light-e55b12fc.svg" alt="4 upstream PRs"></picture></a>
+  <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20is%3Apublic%20author%3ARazluhk%20-user%3ARazluhk"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/figure-2-dark-df5d5ce7.svg"><img src="stack/figure-2-light-c181c1df.svg" alt="6 upstream PRs"></picture></a>
   <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20is%3Apublic%20author%3ARazluhk%20-user%3ARazluhk%20is%3Amerged"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/figure-3-dark-7a2f4c8f.svg"><img src="stack/figure-3-light-e46135ce.svg" alt="2 merged"></picture></a>
   <br>
   <a href="#in-numbers"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/label-code-dark-6e97c467.svg"><img src="stack/label-code-light-db1e1fdb.svg" alt="code:"></picture></a>
