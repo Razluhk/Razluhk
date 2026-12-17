@@ -72,17 +72,17 @@ I am publishing my projects piece by piece, so this list will grow.
 <p>
   <a href="#in-numbers"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/label-github-dark-affba688.svg"><img src="stack/label-github-light-e9780abe.svg" alt="github:"></picture></a>
   <a href="https://github.com/Razluhk?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/figure-1-dark-01df21f6.svg"><img src="stack/figure-1-light-5c823b02.svg" alt="4 projects"></picture></a>
-  <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20is%3Apublic%20author%3ARazluhk%20-user%3ARazluhk"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/figure-2-dark-df5d5ce7.svg"><img src="stack/figure-2-light-c181c1df.svg" alt="6 upstream PRs"></picture></a>
-  <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20is%3Apublic%20author%3ARazluhk%20-user%3ARazluhk%20is%3Amerged"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/figure-3-dark-7a2f4c8f.svg"><img src="stack/figure-3-light-e46135ce.svg" alt="2 merged"></picture></a>
+  <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20is%3Apublic%20author%3ARazluhk%20-user%3ARazluhk"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/figure-2-dark-5342899a.svg"><img src="stack/figure-2-light-e5fd694d.svg" alt="7 upstream PRs"></picture></a>
+  <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20is%3Apublic%20author%3ARazluhk%20-user%3ARazluhk%20is%3Amerged"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/figure-3-dark-d18d29bd.svg"><img src="stack/figure-3-light-3d042026.svg" alt="3 merged"></picture></a>
   <br>
   <a href="#in-numbers"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/label-code-dark-6e97c467.svg"><img src="stack/label-code-light-db1e1fdb.svg" alt="code:"></picture></a>
-  <a href="https://github.com/Razluhk?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/code-bar-dark-48033d40.svg"><img src="stack/code-bar-light-53af16c7.svg" alt="Public code by language"></picture></a>
+  <a href="https://github.com/Razluhk?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/code-bar-dark-23580444.svg"><img src="stack/code-bar-light-e3ba388c.svg" alt="Public code by language"></picture></a>
   <br>
   <a href="#in-numbers"><img src="stack/spacer-166232c9.svg" alt=""></a>
-  <a href="https://github.com/Razluhk?tab=repositories&amp;language=php"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/code-1-dark-9fcefd41.svg"><img src="stack/code-1-light-9603c359.svg" alt="PHP 62%"></picture></a>
+  <a href="https://github.com/Razluhk?tab=repositories&amp;language=php"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/code-1-dark-b6c0c55c.svg"><img src="stack/code-1-light-5dc467f1.svg" alt="PHP 63%"></picture></a>
   <a href="https://github.com/Razluhk?tab=repositories&amp;language=python"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/code-2-dark-9db17e74.svg"><img src="stack/code-2-light-31749f4e.svg" alt="Python 17%"></picture></a>
   <a href="https://github.com/Razluhk?tab=repositories&amp;language=javascript"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/code-3-dark-fb8d235a.svg"><img src="stack/code-3-light-30e7da2b.svg" alt="JavaScript 6%"></picture></a>
-  <a href="https://github.com/Razluhk?tab=repositories&amp;language=css"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/code-4-dark-8a2ad4a0.svg"><img src="stack/code-4-light-62c0bb42.svg" alt="CSS 6%"></picture></a>
+  <a href="https://github.com/Razluhk?tab=repositories&amp;language=css"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/code-4-dark-f8f122b9.svg"><img src="stack/code-4-light-1b0327f4.svg" alt="CSS 5%"></picture></a>
   <a href="https://github.com/Razluhk?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/code-5-dark-92842de9.svg"><img src="stack/code-5-light-936eba55.svg" alt="other 9%"></picture></a>
 </p>
 <!-- numbers:end -->
