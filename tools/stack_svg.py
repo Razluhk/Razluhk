@@ -113,11 +113,12 @@ PROJECTS = [
                "Python, Vue and TypeScript, AGPL-3.0.",
     },
     {
-        "slug": "billuminate", "title": "Billuminate", "url": GH + "Razluhk/billuminate",
-        "text": "Shows received e-invoices (XRechnung, hybrid PDFs) in readable form, right in Nextcloud Files.",
+        "slug": "zirpi", "title": "Zirpi", "url": GH + "Razluhk/zirpi",
+        "text": "Reads e-invoices from all over Europe right in Nextcloud Files: XRechnung, ZUGFeRD, Peppol, "
+                "FatturaPA, KSeF and more.",
         "tags": ["PHP", "AGPL-3.0"],
-        "alt": "Billuminate: shows received e-invoices (XRechnung in UBL and CII, hybrid PDFs with an "
-               "embedded invoice) in readable form, right in Nextcloud Files. PHP, AGPL-3.0.",
+        "alt": "Zirpi: shows e-invoices from all over Europe (XRechnung, ZUGFeRD and Factur-X PDFs, Peppol, "
+               "FatturaPA, KSeF, ebInterface, Facturae) in readable form, right in Nextcloud Files. PHP, AGPL-3.0.",
     },
     {
         "slug": "filestead-reader", "title": "Filestead Reader", "url": GH + "Razluhk/filestead-reader",
