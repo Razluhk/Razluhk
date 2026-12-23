@@ -2,8 +2,8 @@
 <style>@media (prefers-reduced-motion:no-preference){.m{animation:in .45s cubic-bezier(.2,.7,.2,1) 80ms both}@keyframes in{from{opacity:0;transform:translateY(4px)}}}</style>
 <g class="m">
 <rect x="2.5" y="4.5" width="403" height="129" rx="10" fill="#26221f" stroke="#4a443e"/>
-<rect x="18" y="23" width="8" height="8" rx="1.5" fill="#e4572e"/>
-<text x="36.0" y="32.0" font-size="15" fill="#f4efe6" font-weight="600" textLength="45.1" lengthAdjust="spacingAndGlyphs">Zirpi</text>
+<path transform="translate(16 15) scale(0.3750)" fill="#e4572e" fill-rule="evenodd" d="M9 59V10Q9 4 15 4H31Q44.7 4 48 15L62 22L49 29V59L42.3 54L35.7 59L29 54L22.3 59L15.7 54ZM32.2 18.5a3.8 3.8 0 1 0 7.6 0a3.8 3.8 0 1 0 -7.6 0ZM17 29H41V33.5H17ZM17 38H33V42.5H17Z"/>
+<text x="50.0" y="32.0" font-size="15" fill="#f4efe6" font-weight="600" textLength="45.1" lengthAdjust="spacingAndGlyphs">Zirpi</text>
 <path transform="translate(380 22)" d="M0 10 10 0M2.5 0H10v7.5" fill="none" stroke="#a8a29e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="18.0" y="58.0" font-size="12.5" fill="#c2bbb2" font-weight="400" textLength="346.1" lengthAdjust="spacingAndGlyphs">Reads e-invoices from all over Europe right in</text>
 <text x="18.0" y="76.0" font-size="12.5" fill="#c2bbb2" font-weight="400" textLength="331.1" lengthAdjust="spacingAndGlyphs">Nextcloud Files: XRechnung, ZUGFeRD, Peppol,</text>

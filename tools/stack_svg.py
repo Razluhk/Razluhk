@@ -51,7 +51,22 @@ OWN = {
         "M4 3h16a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"
         "M4 8v11h16V8zM10 10.2l5.4 3.3-5.4 3.3z"
     ),
+    # the logos of my own apps, as in their img/app.svg
+    "filestead-sign": (
+        "M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04a1 1 0 0 0 0-1.41l-2.34-2.34"
+        "a1 1 0 0 0-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"
+    ),
+    "filestead-reader": (
+        "M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Zm1 4v12h14V7H5Z"
+        "m4.1 2.6 1.4 1.4-1.6 1.6 1.6 1.6-1.4 1.4-3-3 3-3Zm5.8 0 3 3-3 3-1.4-1.4 1.6-1.6-1.6-1.6 1.4-1.4Z"
+    ),
+    # Zirpi, the bird: drawn on 64 units, see OWN_SIZE
+    "zirpi": (
+        "M9 59V10Q9 4 15 4H31Q44.7 4 48 15L62 22L49 29V59L42.3 54L35.7 59L29 54L22.3 59L15.7 54Z"
+        "M32.2 18.5a3.8 3.8 0 1 0 7.6 0a3.8 3.8 0 1 0 -7.6 0ZM17 29H41V33.5H17ZM17 38H33V42.5H17Z"
+    ),
 }
+OWN_SIZE = {"zirpi": 64}  # width of the drawing, where it is not 24
 
 GH = "https://github.com/"
 ROWS = [
@@ -104,7 +119,8 @@ PIXEL_R = ["11110", "10001", "10001", "11110", "10100", "10010", "10001"]
 # who do not see the image.
 PROJECTS = [
     {
-        "slug": "filestead-sign", "title": "Filestead Sign", "url": GH + "Razluhk/filestead-sign",
+        "slug": "filestead-sign", "title": "Filestead Sign", "icon": "own:filestead-sign",
+        "url": GH + "Razluhk/filestead-sign",
         "text": "Self-hosted e-signatures for Nextcloud. Place fields by drag and drop, invite signers, "
                 "get a PAdES-sealed PDF back.",
         "tags": ["Python", "Vue", "TypeScript", "AGPL-3.0"],
@@ -113,7 +129,8 @@ PROJECTS = [
                "Python, Vue and TypeScript, AGPL-3.0.",
     },
     {
-        "slug": "zirpi", "title": "Zirpi", "url": GH + "Razluhk/zirpi",
+        "slug": "zirpi", "title": "Zirpi", "icon": "own:zirpi",
+        "url": GH + "Razluhk/zirpi",
         "text": "Reads e-invoices from all over Europe right in Nextcloud Files: XRechnung, ZUGFeRD, Peppol, "
                 "FatturaPA, KSeF and more.",
         "tags": ["PHP", "AGPL-3.0"],
@@ -121,7 +138,8 @@ PROJECTS = [
                "FatturaPA, KSeF, ebInterface, Facturae) in readable form, right in Nextcloud Files. PHP, AGPL-3.0.",
     },
     {
-        "slug": "filestead-reader", "title": "Filestead Reader", "url": GH + "Razluhk/filestead-reader",
+        "slug": "filestead-reader", "title": "Filestead Reader", "icon": "own:filestead-reader",
+        "url": GH + "Razluhk/filestead-reader",
         "text": "A reading view for Markdown and HTML files in Nextcloud, rendered on the server and shown "
                 "without scripts.",
         "tags": ["PHP", "AGPL-3.0"],
@@ -129,7 +147,8 @@ PROJECTS = [
                "server and shown without scripts. PHP, AGPL-3.0.",
     },
     {
-        "slug": "svelteplugin", "title": "Notepad++ Svelte Support", "url": GH + "Razluhk/svelteplugin",
+        "slug": "svelteplugin", "title": "Notepad++ Svelte Support", "icon": "svelte",
+        "url": GH + "Razluhk/svelteplugin",
         "text": "A Notepad++ plugin for Svelte 5 that colors markup, script and style by their own rules, "
                 "plus a UDL with autocomplete.",
         "tags": ["C++", "Svelte 5", "MIT"],
@@ -174,6 +193,7 @@ MONO = 0.602  # advance of one monospace glyph, as a share of the font size
 CARD_W = 408  # two fit side by side in the profile README, 831 to 846 px wide on a desktop
 CARD_H = 130
 CARD_PAD = 16
+CARD_ICON = 24
 CARD_TEXT = 12.5
 CARD_CHARS = int((CARD_W - MX * 2 - CARD_PAD * 2) / (CARD_TEXT * MONO))
 CARD_STEP = 80
@@ -342,17 +362,19 @@ def hello(theme: dict) -> str:
 
 
 def card(project: dict, theme: dict, delay: int) -> str:
-    """A project: title, up to three lines of text, tags."""
+    """A project: its own logo, title, up to three lines of text, tags."""
     inner = CARD_W - MX * 2
     left = MX + CARD_PAD
     rows = textwrap.wrap(project["text"], CARD_CHARS)
     if len(rows) > 3:
         raise SystemExit(f'{project["title"]}: the card text needs {len(rows)} lines, three fit')
+    data, rule = icon_path(project["icon"])
+    scale = CARD_ICON / OWN_SIZE.get(project["icon"].removeprefix("own:"), 24)
     body = [
         f'<rect x="{MX + 0.5}" y="{MY + 0.5}" width="{inner - 1}" height="{CARD_H - 1}" rx="10" '
         f'fill="{theme["chip"]}" stroke="{theme["edge"]}"/>',
-        f'<rect x="{left}" y="{MY + 19}" width="8" height="8" rx="1.5" fill="{ACCENT}"/>',
-        line(left + 18, MY + 28, project["title"], theme["text"], 600, 15),
+        f'<path transform="translate({left - 2} {MY + 11}) scale({scale:.4f})" fill="{ACCENT}"{rule} d="{data}"/>',
+        line(left + 32, MY + 28, project["title"], theme["text"], 600, 15),
         # arrow to the top right: the card leads somewhere
         f'<path transform="translate({MX + inner - CARD_PAD - 10} {MY + 18})" d="M0 10 10 0M2.5 0H10v7.5" fill="none" '
         f'stroke="{theme["label"]}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>',
