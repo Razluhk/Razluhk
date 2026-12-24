@@ -3,11 +3,11 @@
 <g class="m">
 <clipPath id="c"><rect x="2" y="14" width="496" height="10" rx="5"/></clipPath>
 <g clip-path="url(#c)">
-<rect x="2.0" y="14" width="209.8" height="10" fill="#e4572e"/>
-<rect x="213.8" y="14" width="141.5" height="10" fill="#e7dfcf"/>
-<rect x="357.4" y="14" width="43.9" height="10" fill="#a8a29e"/>
-<rect x="403.3" y="14" width="24.4" height="10" fill="#78716c"/>
-<rect x="429.7" y="14" width="68.3" height="10" fill="#4a443e"/>
+<rect x="2.0" y="14" width="229.4" height="10" fill="#e4572e"/>
+<rect x="233.4" y="14" width="122.0" height="10" fill="#57504a"/>
+<rect x="357.4" y="14" width="53.7" height="10" fill="#8a8177"/>
+<rect x="413.0" y="14" width="19.5" height="10" fill="#b5ab9e"/>
+<rect x="434.6" y="14" width="63.4" height="10" fill="#d9cfbc"/>
 </g>
 </g>
 </svg>

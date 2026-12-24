@@ -72,17 +72,17 @@ I am publishing my projects piece by piece, so this list will grow.
 <p>
   <a href="#in-numbers"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/label-github-dark-affba688.svg"><img src="stack/label-github-light-e9780abe.svg" alt="github:"></picture></a>
   <a href="https://github.com/Razluhk?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/figure-1-dark-01df21f6.svg"><img src="stack/figure-1-light-5c823b02.svg" alt="4 projects"></picture></a>
-  <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20is%3Apublic%20author%3ARazluhk%20-user%3ARazluhk"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/figure-2-dark-5342899a.svg"><img src="stack/figure-2-light-e5fd694d.svg" alt="7 upstream PRs"></picture></a>
-  <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20is%3Apublic%20author%3ARazluhk%20-user%3ARazluhk%20is%3Amerged"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/figure-3-dark-ee404f54.svg"><img src="stack/figure-3-light-5e2250c6.svg" alt="5 merged"></picture></a>
+  <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20is%3Apublic%20author%3ARazluhk%20-user%3ARazluhk"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/figure-2-dark-d890cab5.svg"><img src="stack/figure-2-light-996838b7.svg" alt="12 upstream PRs"></picture></a>
+  <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20is%3Apublic%20author%3ARazluhk%20-user%3ARazluhk%20is%3Amerged"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/figure-3-dark-00222ce1.svg"><img src="stack/figure-3-light-b166c825.svg" alt="6 merged"></picture></a>
   <br>
   <a href="#in-numbers"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/label-code-dark-6e97c467.svg"><img src="stack/label-code-light-db1e1fdb.svg" alt="code:"></picture></a>
-  <a href="https://github.com/Razluhk?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/code-bar-dark-0024731a.svg"><img src="stack/code-bar-light-5ea61390.svg" alt="Public code by language"></picture></a>
+  <a href="https://github.com/Razluhk?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/code-bar-dark-8520152d.svg"><img src="stack/code-bar-light-0e39e369.svg" alt="Public code by language"></picture></a>
   <br>
   <a href="#in-numbers"><img src="stack/spacer-166232c9.svg" alt=""></a>
-  <a href="https://github.com/Razluhk?tab=repositories&amp;language=php"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/code-1-dark-f457b37a.svg"><img src="stack/code-1-light-7b00a1c0.svg" alt="PHP 43%"></picture></a>
-  <a href="https://github.com/Razluhk?tab=repositories&amp;language=python"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/code-2-dark-79c31701.svg"><img src="stack/code-2-light-573c0ed3.svg" alt="Python 29%"></picture></a>
-  <a href="https://github.com/Razluhk?tab=repositories&amp;language=javascript"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/code-3-dark-54750bbe.svg"><img src="stack/code-3-light-0be6d4f9.svg" alt="JavaScript 9%"></picture></a>
-  <a href="https://github.com/Razluhk?tab=repositories&amp;language=vue"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/code-4-dark-bb1f87ca.svg"><img src="stack/code-4-light-c40df9a8.svg" alt="Vue 5%"></picture></a>
-  <a href="https://github.com/Razluhk?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/code-5-dark-eaabe4d5.svg"><img src="stack/code-5-light-e5c96ae4.svg" alt="other 14%"></picture></a>
+  <a href="https://github.com/Razluhk?tab=repositories&amp;language=php"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/code-1-dark-99c20be0.svg"><img src="stack/code-1-light-1b7463c3.svg" alt="PHP 47%"></picture></a>
+  <a href="https://github.com/Razluhk?tab=repositories&amp;language=python"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/code-2-dark-47f442db.svg"><img src="stack/code-2-light-1b55b01c.svg" alt="Python 25%"></picture></a>
+  <a href="https://github.com/Razluhk?tab=repositories&amp;language=javascript"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/code-3-dark-88345d39.svg"><img src="stack/code-3-light-627af2e3.svg" alt="JavaScript 11%"></picture></a>
+  <a href="https://github.com/Razluhk?tab=repositories&amp;language=vue"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/code-4-dark-45f56661.svg"><img src="stack/code-4-light-e7acd3eb.svg" alt="Vue 4%"></picture></a>
+  <a href="https://github.com/Razluhk?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/code-5-dark-244834d0.svg"><img src="stack/code-5-light-570fb077.svg" alt="other 13%"></picture></a>
 </p>
 <!-- numbers:end -->
