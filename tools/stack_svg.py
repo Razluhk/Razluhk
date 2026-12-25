@@ -52,14 +52,6 @@ OWN = {
         "M4 8v11h16V8zM10 10.2l5.4 3.3-5.4 3.3z"
     ),
     # the logos of my own apps, as in their img/app.svg
-    "filestead-sign": (
-        "M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04a1 1 0 0 0 0-1.41l-2.34-2.34"
-        "a1 1 0 0 0-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"
-    ),
-    "filestead-reader": (
-        "M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Zm1 4v12h14V7H5Z"
-        "m4.1 2.6 1.4 1.4-1.6 1.6 1.6 1.6-1.4 1.4-3-3 3-3Zm5.8 0 3 3-3 3-1.4-1.4 1.6-1.6-1.6-1.6 1.4-1.4Z"
-    ),
     # Zirpi, the bird: drawn on 64 units, see OWN_SIZE
     "zirpi": (
         "M9 59V10Q9 4 15 4H31Q44.7 4 48 15L62 22L49 29V59L42.3 54L35.7 59L29 54L22.3 59L15.7 54Z"
@@ -119,16 +111,6 @@ PIXEL_R = ["11110", "10001", "10001", "11110", "10100", "10010", "10001"]
 # who do not see the image.
 PROJECTS = [
     {
-        "slug": "filestead-sign", "title": "Filestead Sign", "icon": "own:filestead-sign",
-        "url": GH + "Razluhk/filestead-sign",
-        "text": "Self-hosted e-signatures for Nextcloud. Place fields by drag and drop, invite signers, "
-                "get a PAdES-sealed PDF back.",
-        "tags": ["Python", "Vue", "TypeScript", "AGPL-3.0"],
-        "alt": "Filestead Sign: self-hosted e-signatures for Nextcloud. Place signature fields by drag and drop, "
-               "invite internal and external signers, get a PAdES-sealed PDF back next to the original. "
-               "Python, Vue and TypeScript, AGPL-3.0.",
-    },
-    {
         "slug": "zirpi", "title": "Zirpi", "icon": "own:zirpi",
         "url": GH + "Razluhk/zirpi",
         "text": "Reads e-invoices from all over Europe right in Nextcloud Files: XRechnung, ZUGFeRD, Peppol, "
@@ -136,15 +118,6 @@ PROJECTS = [
         "tags": ["PHP", "AGPL-3.0"],
         "alt": "Zirpi: shows e-invoices from all over Europe (XRechnung, ZUGFeRD and Factur-X PDFs, Peppol, "
                "FatturaPA, KSeF, ebInterface, Facturae) in readable form, right in Nextcloud Files. PHP, AGPL-3.0.",
-    },
-    {
-        "slug": "filestead-reader", "title": "Filestead Reader", "icon": "own:filestead-reader",
-        "url": GH + "Razluhk/filestead-reader",
-        "text": "A reading view for Markdown and HTML files in Nextcloud, rendered on the server and shown "
-                "without scripts.",
-        "tags": ["PHP", "AGPL-3.0"],
-        "alt": "Filestead Reader: a reading view for Markdown and HTML files in Nextcloud, rendered on the "
-               "server and shown without scripts. PHP, AGPL-3.0.",
     },
     {
         "slug": "svelteplugin", "title": "Notepad++ Svelte Support", "icon": "svelte",

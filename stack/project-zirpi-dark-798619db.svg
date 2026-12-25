@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="408" height="138" viewBox="0 0 408 138" role="img" aria-label="Zirpi" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14">
-<style>@media (prefers-reduced-motion:no-preference){.m{animation:in .45s cubic-bezier(.2,.7,.2,1) 80ms both}@keyframes in{from{opacity:0;transform:translateY(4px)}}}</style>
+<style>@media (prefers-reduced-motion:no-preference){.m{animation:in .45s cubic-bezier(.2,.7,.2,1) 0ms both}@keyframes in{from{opacity:0;transform:translateY(4px)}}}</style>
 <g class="m">
 <rect x="2.5" y="4.5" width="403" height="129" rx="10" fill="#26221f" stroke="#4a443e"/>
 <path transform="translate(16 15) scale(0.3750)" fill="#e4572e" fill-rule="evenodd" d="M9 59V10Q9 4 15 4H31Q44.7 4 48 15L62 22L49 29V59L42.3 54L35.7 59L29 54L22.3 59L15.7 54ZM32.2 18.5a3.8 3.8 0 1 0 7.6 0a3.8 3.8 0 1 0 -7.6 0ZM17 29H41V33.5H17ZM17 38H33V42.5H17Z"/>
