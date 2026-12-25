@@ -12,7 +12,7 @@ is checked and when it ships stays my call.
 <!-- projects:start -->
 <p>
   <a href="https://github.com/Razluhk/zirpi"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/project-zirpi-dark-798619db.svg"><img src="stack/project-zirpi-light-b9e33e68.svg" alt="Zirpi: shows e-invoices from all over Europe (XRechnung, ZUGFeRD and Factur-X PDFs, Peppol, FatturaPA, KSeF, ebInterface, Facturae) in readable form, right in Nextcloud Files. PHP, AGPL-3.0."></picture></a>
-  <a href="https://github.com/Razluhk/svelteplugin"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/project-svelteplugin-dark-6215ec55.svg"><img src="stack/project-svelteplugin-light-01de80e2.svg" alt="Notepad++ Svelte Support: a Notepad++ plugin for Svelte 5 that colors markup, script and style by their own rules, light and dark, plus a UDL with autocomplete. C++, MIT."></picture></a>
+  <a href="https://github.com/Razluhk/svelteplugin"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/project-svelteplugin-dark-13a0a0e2.svg"><img src="stack/project-svelteplugin-light-25a0e5a8.svg" alt="Svelte for Notepad++: a Notepad++ plugin for Svelte 5 that colors markup, script and style by their own rules, light and dark, plus a UDL with autocomplete. C++, MIT."></picture></a>
 </p>
 <!-- projects:end -->
 

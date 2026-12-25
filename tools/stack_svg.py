@@ -120,12 +120,12 @@ PROJECTS = [
                "FatturaPA, KSeF, ebInterface, Facturae) in readable form, right in Nextcloud Files. PHP, AGPL-3.0.",
     },
     {
-        "slug": "svelteplugin", "title": "Notepad++ Svelte Support", "icon": "svelte",
+        "slug": "svelteplugin", "title": "Svelte for Notepad++", "icon": "svelte",
         "url": GH + "Razluhk/svelteplugin",
         "text": "A Notepad++ plugin for Svelte 5 that colors markup, script and style by their own rules, "
                 "plus a UDL with autocomplete.",
         "tags": ["C++", "Svelte 5", "MIT"],
-        "alt": "Notepad++ Svelte Support: a Notepad++ plugin for Svelte 5 that colors markup, script and "
+        "alt": "Svelte for Notepad++: a Notepad++ plugin for Svelte 5 that colors markup, script and "
                "style by their own rules, light and dark, plus a UDL with autocomplete. C++, MIT.",
     },
 ]
