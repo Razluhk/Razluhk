@@ -19,8 +19,8 @@ written. The workflow "Numbers" runs both commands once a day.
 
 The logos come from Simple Icons 16.41.0 (https://github.com/simple-icons/simple-icons,
 CC0-1.0), one file per brand in tools/icons/. The brands remain trademarks of
-their owners. Four chips (C++, ChromaDB, Whisper, Playwright) carry a plain
-pictogram drawn here, not a brand logo.
+their owners. Five chips (C++, ChromaDB, Strata, Whisper, Playwright) carry a
+plain pictogram drawn here, not a brand logo.
 """
 import argparse
 import hashlib
@@ -56,6 +56,12 @@ OWN = {
         "M14.66 6.34A8 8 0 1 0 14.66 17.66L12.39 15.39A4.8 4.8 0 1 1 12.39 8.61Z"
         "M13.8 9.5h1.6v1.7h1.7v1.6h-1.7v1.7h-1.6v-1.7h-1.7v-1.6h1.7z"
         "M20 9.5h1.6v1.7h1.7v1.6h-1.7v1.7H20v-1.7h-1.7v-1.6H20z"
+    ),
+    # strata: three layers on top of each other
+    "layers": (
+        "M12 2.5l10 5-10 5-10-5z"
+        "M4.2 10.9L12 14.8l7.8-3.9L22 12l-10 5-10-5z"
+        "M4.2 15.4L12 19.3l7.8-3.9L22 16.5l-10 5-10-5z"
     ),
     # the logos of my own apps, as in their img/app.svg
     # Zirpi, the bird: drawn on 64 units, see OWN_SIZE
@@ -94,6 +100,7 @@ ROWS = [
         ("ChromaDB", "own:database", GH + "chroma-core/chroma"),
     ]),
     ("local ai", [
+        ("Strata", "own:layers", GH + "Niko1221/Strata"),
         ("Ollama", "ollama", GH + "ollama/ollama"),
         ("ONNX Runtime", "onnx", GH + "microsoft/onnxruntime"),
         ("MCP", "modelcontextprotocol", GH + "modelcontextprotocol/modelcontextprotocol"),

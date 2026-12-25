@@ -48,17 +48,18 @@ I am publishing my projects piece by piece, so this list will grow.
   <a href="https://github.com/chroma-core/chroma"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/chromadb-dark-9fe71bb7.svg"><img src="stack/chromadb-light-b6bcf3fb.svg" alt="ChromaDB"></picture></a>
   <br>
   <a href="#stack"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/label-local-ai-dark-f6f40bb9.svg"><img src="stack/label-local-ai-light-7ae24c92.svg" alt="local ai:"></picture></a>
-  <a href="https://github.com/ollama/ollama"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/ollama-dark-8459019f.svg"><img src="stack/ollama-light-fd51bc45.svg" alt="Ollama"></picture></a>
-  <a href="https://github.com/microsoft/onnxruntime"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/onnx-runtime-dark-7eed1c44.svg"><img src="stack/onnx-runtime-light-2facd157.svg" alt="ONNX Runtime"></picture></a>
-  <a href="https://github.com/modelcontextprotocol/modelcontextprotocol"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/mcp-dark-0dffebb8.svg"><img src="stack/mcp-light-aedabf13.svg" alt="MCP"></picture></a>
-  <a href="https://github.com/openai/whisper"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/whisper-dark-e0e06d7f.svg"><img src="stack/whisper-light-36951099.svg" alt="Whisper"></picture></a>
+  <a href="https://github.com/Niko1221/Strata"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/strata-dark-984cfec3.svg"><img src="stack/strata-light-ab9a290e.svg" alt="Strata"></picture></a>
+  <a href="https://github.com/ollama/ollama"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/ollama-dark-7d784c5a.svg"><img src="stack/ollama-light-af726470.svg" alt="Ollama"></picture></a>
+  <a href="https://github.com/microsoft/onnxruntime"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/onnx-runtime-dark-139364ef.svg"><img src="stack/onnx-runtime-light-3e257585.svg" alt="ONNX Runtime"></picture></a>
+  <a href="https://github.com/modelcontextprotocol/modelcontextprotocol"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/mcp-dark-0758b824.svg"><img src="stack/mcp-light-83734f90.svg" alt="MCP"></picture></a>
+  <a href="https://github.com/openai/whisper"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/whisper-dark-4ee83348.svg"><img src="stack/whisper-light-0b126bdd.svg" alt="Whisper"></picture></a>
   <br>
-  <a href="#stack"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/label-ops-dark-1f218f28.svg"><img src="stack/label-ops-light-499b49d1.svg" alt="ops:"></picture></a>
-  <a href="https://github.com/moby/moby"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/docker-dark-e278333a.svg"><img src="stack/docker-light-391d8d78.svg" alt="Docker"></picture></a>
-  <a href="https://github.com/moby/swarmkit"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/swarm-dark-03bed2a8.svg"><img src="stack/swarm-light-7d036bc7.svg" alt="Swarm"></picture></a>
-  <a href="https://github.com/nginx/nginx"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/nginx-dark-2490ee8a.svg"><img src="stack/nginx-light-484aaef3.svg" alt="Nginx"></picture></a>
-  <a href="https://codeberg.org/forgejo/forgejo"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/forgejo-dark-ce6e4db7.svg"><img src="stack/forgejo-light-2d1fab00.svg" alt="Forgejo"></picture></a>
-  <a href="https://github.com/microsoft/playwright"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/playwright-dark-878c73aa.svg"><img src="stack/playwright-light-cede0e31.svg" alt="Playwright"></picture></a>
+  <a href="#stack"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/label-ops-dark-18ffa5e9.svg"><img src="stack/label-ops-light-3a8a892f.svg" alt="ops:"></picture></a>
+  <a href="https://github.com/moby/moby"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/docker-dark-0a1c0393.svg"><img src="stack/docker-light-e49567cc.svg" alt="Docker"></picture></a>
+  <a href="https://github.com/moby/swarmkit"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/swarm-dark-408434b5.svg"><img src="stack/swarm-light-4eece56b.svg" alt="Swarm"></picture></a>
+  <a href="https://github.com/nginx/nginx"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/nginx-dark-3fc3f767.svg"><img src="stack/nginx-light-5acc7bfe.svg" alt="Nginx"></picture></a>
+  <a href="https://codeberg.org/forgejo/forgejo"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/forgejo-dark-445e988d.svg"><img src="stack/forgejo-light-6c81f6d6.svg" alt="Forgejo"></picture></a>
+  <a href="https://github.com/microsoft/playwright"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/playwright-dark-b07114a1.svg"><img src="stack/playwright-light-70d8676e.svg" alt="Playwright"></picture></a>
 </p>
 <!-- stack:end -->
 
