@@ -490,7 +490,7 @@ def linked(url: str, inner: str) -> str:
 
 def hello_block(folder: str, only: str | None = None) -> str:
     # Stays the page's first heading; the alt text is what a screen reader says.
-    return f'<h1><a href="#what-im-building">{picture("hello", HELLO, folder, only)}</a></h1>'
+    return f'<h1><a href="#projects">{picture("hello", HELLO, folder, only)}</a></h1>'
 
 
 def projects_block(folder: str, only: str | None = None) -> str:
@@ -508,7 +508,7 @@ def stack_block(folder: str, only: str | None = None) -> str:
         if i:
             lines.append("  <br>")
         # Linked to the heading, or GitHub links the image to its own file.
-        lines.append(linked("#what-i-build-it-with", picture("label-" + slug(name), name + ":", folder, only)))
+        lines.append(linked("#stack", picture("label-" + slug(name), name + ":", folder, only)))
         for item, _, url in items:
             lines.append(linked(url, picture(slug(item), item, folder, only)))
     lines.append("</p>")
@@ -516,7 +516,7 @@ def stack_block(folder: str, only: str | None = None) -> str:
 
 
 def numbers_block(shown: dict, folder: str, only: str | None = None) -> str:
-    here = "#how-its-going"
+    here = "#in-numbers"
     lines = ["<p>", linked(here, picture("label-github", "github:", folder, only))]
     for i, (number, word, url) in enumerate(shown["figures"]):
         lines.append(linked(url, picture(f"figure-{i + 1}", f"{number} {word}", folder, only)))
@@ -562,11 +562,11 @@ def preview(folder: str, shown: dict | None) -> str:
                 f"{hello_block(folder, name)}\n<p>I turn current technology into tools that save people time: "
                 "automation, local AI, self-hosted apps and small utilities. I design the systems, make the decisions and stay "
                 "close to the result.</p>\n"
-                f'<h2 id="what-im-building">What I&#39;m building</h2>\n{projects_block(folder, name)}\n'
-                f'<h2 id="what-i-build-it-with">What I build it with</h2>\n{stack_block(folder, name)}'
+                f'<h2 id="projects">Projects</h2>\n{projects_block(folder, name)}\n'
+                f"<h2>Stack</h2>\n{stack_block(folder, name)}"
             )
             if shown:
-                inner += f'\n<h2 id="how-its-going">How it&#39;s going</h2>\n{numbers_block(shown, folder, name)}'
+                inner += f"\n<h2>In numbers</h2>\n{numbers_block(shown, folder, name)}"
             parts.append(
                 f'<section style="background:{theme["page"]};color:{ink}"><div style="width:{width}px;'
                 f'outline:1px dashed #8886" data-theme="{name}" data-width="{width}">{inner}\n</div></section>'
