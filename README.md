@@ -26,41 +26,39 @@ I am publishing my projects piece by piece, so this list will grow.
   <a href="https://github.com/python/cpython"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/python-dark-1de41fc8.svg"><img src="stack/python-light-743b6977.svg" alt="Python"></picture></a>
   <a href="https://github.com/php/php-src"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/php-dark-caa3956b.svg"><img src="stack/php-light-13b03133.svg" alt="PHP"></picture></a>
   <a href="https://github.com/microsoft/TypeScript"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/typescript-dark-1e0ad6d1.svg"><img src="stack/typescript-light-06091e6b.svg" alt="TypeScript"></picture></a>
-  <a href="https://github.com/golang/go"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/go-dark-47dac24f.svg"><img src="stack/go-light-62d070ea.svg" alt="Go"></picture></a>
-  <a href="https://savannah.gnu.org/git/?group=bash"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/bash-dark-d2ee86c1.svg"><img src="stack/bash-light-9c4b2af4.svg" alt="Bash"></picture></a>
+  <a href="https://github.com/cplusplus/draft"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/c-dark-ef2e63ba.svg"><img src="stack/c-light-010c5c00.svg" alt="C++"></picture></a>
+  <a href="https://github.com/golang/go"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/go-dark-17e78683.svg"><img src="stack/go-light-8066f174.svg" alt="Go"></picture></a>
   <br>
   <a href="#stack"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/label-backend-dark-02853215.svg"><img src="stack/label-backend-light-05320f9e.svg" alt="backend:"></picture></a>
-  <a href="https://github.com/fastapi/fastapi"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/fastapi-dark-96e011e0.svg"><img src="stack/fastapi-light-34856033.svg" alt="FastAPI"></picture></a>
-  <a href="https://github.com/nextcloud/app_api"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/nextcloud-appapi-dark-c6335edc.svg"><img src="stack/nextcloud-appapi-light-267e9f79.svg" alt="Nextcloud AppAPI"></picture></a>
-  <a href="https://github.com/symfony/symfony"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/symfony-dark-41c030fe.svg"><img src="stack/symfony-light-a486d852.svg" alt="Symfony"></picture></a>
-  <a href="https://github.com/pytest-dev/pytest"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/pytest-dark-a17cf482.svg"><img src="stack/pytest-light-7d9ec5ec.svg" alt="pytest"></picture></a>
+  <a href="https://github.com/nextcloud/app_api"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/nextcloud-appapi-dark-46a2d367.svg"><img src="stack/nextcloud-appapi-light-0eb9af3d.svg" alt="Nextcloud AppAPI"></picture></a>
+  <a href="https://github.com/symfony/symfony"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/symfony-dark-2417268f.svg"><img src="stack/symfony-light-bbbe8807.svg" alt="Symfony"></picture></a>
+  <a href="https://github.com/pytest-dev/pytest"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/pytest-dark-8ef3d7fd.svg"><img src="stack/pytest-light-0ba54683.svg" alt="pytest"></picture></a>
   <br>
-  <a href="#stack"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/label-frontend-dark-fe3640f6.svg"><img src="stack/label-frontend-light-814ea3c7.svg" alt="frontend:"></picture></a>
-  <a href="https://github.com/vuejs/core"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/vue-dark-09c7fd4f.svg"><img src="stack/vue-light-5d4b3411.svg" alt="Vue"></picture></a>
-  <a href="https://github.com/sveltejs/svelte"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/svelte-dark-6739bfa8.svg"><img src="stack/svelte-light-03190c43.svg" alt="Svelte"></picture></a>
-  <a href="https://github.com/vitejs/vite"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/vite-dark-5a427af1.svg"><img src="stack/vite-light-7b471cf5.svg" alt="Vite"></picture></a>
-  <a href="https://github.com/vitest-dev/vitest"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/vitest-dark-c1df9c66.svg"><img src="stack/vitest-light-793e6c3d.svg" alt="Vitest"></picture></a>
-  <a href="https://github.com/mrdoob/three.js"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/threejs-dark-9989d1cb.svg"><img src="stack/threejs-light-d9f2406f.svg" alt="three.js"></picture></a>
+  <a href="#stack"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/label-frontend-dark-eb64aa2c.svg"><img src="stack/label-frontend-light-98bf40af.svg" alt="frontend:"></picture></a>
+  <a href="https://github.com/vuejs/core"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/vue-dark-6b7241d9.svg"><img src="stack/vue-light-7655b3e1.svg" alt="Vue"></picture></a>
+  <a href="https://github.com/sveltejs/svelte"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/svelte-dark-106d45e8.svg"><img src="stack/svelte-light-5ce98e9c.svg" alt="Svelte"></picture></a>
+  <a href="https://github.com/vitejs/vite"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/vite-dark-9b2c5fa5.svg"><img src="stack/vite-light-d8811ebb.svg" alt="Vite"></picture></a>
+  <a href="https://github.com/vitest-dev/vitest"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/vitest-dark-2dde6aaf.svg"><img src="stack/vitest-light-7a57287b.svg" alt="Vitest"></picture></a>
+  <a href="https://github.com/mrdoob/three.js"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/threejs-dark-03bb7e2f.svg"><img src="stack/threejs-light-fdce3ba5.svg" alt="three.js"></picture></a>
   <br>
-  <a href="#stack"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/label-data-dark-91d97e25.svg"><img src="stack/label-data-light-d43870f3.svg" alt="data:"></picture></a>
-  <a href="https://github.com/postgres/postgres"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/postgresql-dark-d47527a3.svg"><img src="stack/postgresql-light-d027ed97.svg" alt="PostgreSQL"></picture></a>
-  <a href="https://github.com/sqlite/sqlite"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/sqlite-dark-e67ab4d9.svg"><img src="stack/sqlite-light-42974ac1.svg" alt="SQLite"></picture></a>
-  <a href="https://github.com/MariaDB/server"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/mariadb-dark-235698dc.svg"><img src="stack/mariadb-light-3eaf552a.svg" alt="MariaDB"></picture></a>
-  <a href="https://github.com/redis/redis"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/redis-dark-ffd45174.svg"><img src="stack/redis-light-7230231c.svg" alt="Redis"></picture></a>
-  <a href="https://github.com/chroma-core/chroma"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/chromadb-dark-06c88d45.svg"><img src="stack/chromadb-light-5d7e03a3.svg" alt="ChromaDB"></picture></a>
+  <a href="#stack"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/label-data-dark-e7b4fe20.svg"><img src="stack/label-data-light-b2403e87.svg" alt="data:"></picture></a>
+  <a href="https://github.com/postgres/postgres"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/postgresql-dark-647339f4.svg"><img src="stack/postgresql-light-62a6bcf2.svg" alt="PostgreSQL"></picture></a>
+  <a href="https://github.com/sqlite/sqlite"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/sqlite-dark-1f460393.svg"><img src="stack/sqlite-light-9ee5a186.svg" alt="SQLite"></picture></a>
+  <a href="https://github.com/redis/redis"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/redis-dark-8021c293.svg"><img src="stack/redis-light-84fe42ba.svg" alt="Redis"></picture></a>
+  <a href="https://github.com/chroma-core/chroma"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/chromadb-dark-9fe71bb7.svg"><img src="stack/chromadb-light-b6bcf3fb.svg" alt="ChromaDB"></picture></a>
   <br>
-  <a href="#stack"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/label-local-ai-dark-c69fd19a.svg"><img src="stack/label-local-ai-light-48a56192.svg" alt="local ai:"></picture></a>
-  <a href="https://github.com/ollama/ollama"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/ollama-dark-eef5cf1a.svg"><img src="stack/ollama-light-f3006bad.svg" alt="Ollama"></picture></a>
-  <a href="https://github.com/microsoft/onnxruntime"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/onnx-runtime-dark-1d4dfbbf.svg"><img src="stack/onnx-runtime-light-3915028d.svg" alt="ONNX Runtime"></picture></a>
-  <a href="https://github.com/modelcontextprotocol/modelcontextprotocol"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/mcp-dark-a838e4de.svg"><img src="stack/mcp-light-54f8c89d.svg" alt="MCP"></picture></a>
-  <a href="https://github.com/openai/whisper"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/whisper-dark-d472fd3e.svg"><img src="stack/whisper-light-699a02f7.svg" alt="Whisper"></picture></a>
+  <a href="#stack"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/label-local-ai-dark-f6f40bb9.svg"><img src="stack/label-local-ai-light-7ae24c92.svg" alt="local ai:"></picture></a>
+  <a href="https://github.com/ollama/ollama"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/ollama-dark-8459019f.svg"><img src="stack/ollama-light-fd51bc45.svg" alt="Ollama"></picture></a>
+  <a href="https://github.com/microsoft/onnxruntime"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/onnx-runtime-dark-7eed1c44.svg"><img src="stack/onnx-runtime-light-2facd157.svg" alt="ONNX Runtime"></picture></a>
+  <a href="https://github.com/modelcontextprotocol/modelcontextprotocol"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/mcp-dark-0dffebb8.svg"><img src="stack/mcp-light-aedabf13.svg" alt="MCP"></picture></a>
+  <a href="https://github.com/openai/whisper"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/whisper-dark-e0e06d7f.svg"><img src="stack/whisper-light-36951099.svg" alt="Whisper"></picture></a>
   <br>
-  <a href="#stack"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/label-ops-dark-54d7e459.svg"><img src="stack/label-ops-light-b598a45e.svg" alt="ops:"></picture></a>
-  <a href="https://github.com/moby/moby"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/docker-dark-6c717eca.svg"><img src="stack/docker-light-a133cb7c.svg" alt="Docker"></picture></a>
-  <a href="https://github.com/moby/swarmkit"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/swarm-dark-6b46acf7.svg"><img src="stack/swarm-light-b3f9ef76.svg" alt="Swarm"></picture></a>
-  <a href="https://github.com/nginx/nginx"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/nginx-dark-d328bab4.svg"><img src="stack/nginx-light-003f6523.svg" alt="Nginx"></picture></a>
-  <a href="https://codeberg.org/forgejo/forgejo"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/forgejo-dark-68520ce2.svg"><img src="stack/forgejo-light-22f3efde.svg" alt="Forgejo"></picture></a>
-  <a href="https://github.com/microsoft/playwright"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/playwright-dark-8e45a397.svg"><img src="stack/playwright-light-3f5c155f.svg" alt="Playwright"></picture></a>
+  <a href="#stack"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/label-ops-dark-1f218f28.svg"><img src="stack/label-ops-light-499b49d1.svg" alt="ops:"></picture></a>
+  <a href="https://github.com/moby/moby"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/docker-dark-e278333a.svg"><img src="stack/docker-light-391d8d78.svg" alt="Docker"></picture></a>
+  <a href="https://github.com/moby/swarmkit"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/swarm-dark-03bed2a8.svg"><img src="stack/swarm-light-7d036bc7.svg" alt="Swarm"></picture></a>
+  <a href="https://github.com/nginx/nginx"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/nginx-dark-2490ee8a.svg"><img src="stack/nginx-light-484aaef3.svg" alt="Nginx"></picture></a>
+  <a href="https://codeberg.org/forgejo/forgejo"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/forgejo-dark-ce6e4db7.svg"><img src="stack/forgejo-light-2d1fab00.svg" alt="Forgejo"></picture></a>
+  <a href="https://github.com/microsoft/playwright"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/playwright-dark-878c73aa.svg"><img src="stack/playwright-light-cede0e31.svg" alt="Playwright"></picture></a>
 </p>
 <!-- stack:end -->
 

@@ -19,8 +19,8 @@ written. The workflow "Numbers" runs both commands once a day.
 
 The logos come from Simple Icons 16.41.0 (https://github.com/simple-icons/simple-icons,
 CC0-1.0), one file per brand in tools/icons/. The brands remain trademarks of
-their owners. Three technologies have no logo there (ChromaDB, Whisper,
-Playwright); they get a plain pictogram drawn here, not a brand logo.
+their owners. Four chips (C++, ChromaDB, Whisper, Playwright) carry a plain
+pictogram drawn here, not a brand logo.
 """
 import argparse
 import hashlib
@@ -51,6 +51,12 @@ OWN = {
         "M4 3h16a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"
         "M4 8v11h16V8zM10 10.2l5.4 3.3-5.4 3.3z"
     ),
+    # a letter C with two plus signs
+    "cpp": (
+        "M14.66 6.34A8 8 0 1 0 14.66 17.66L12.39 15.39A4.8 4.8 0 1 1 12.39 8.61Z"
+        "M13.8 9.5h1.6v1.7h1.7v1.6h-1.7v1.7h-1.6v-1.7h-1.7v-1.6h1.7z"
+        "M20 9.5h1.6v1.7h1.7v1.6h-1.7v1.7H20v-1.7h-1.7v-1.6H20z"
+    ),
     # the logos of my own apps, as in their img/app.svg
     # Zirpi, the bird: drawn on 64 units, see OWN_SIZE
     "zirpi": (
@@ -66,11 +72,10 @@ ROWS = [
         ("Python", "python", GH + "python/cpython"),
         ("PHP", "php", GH + "php/php-src"),
         ("TypeScript", "typescript", GH + "microsoft/TypeScript"),
+        ("C++", "own:cpp", GH + "cplusplus/draft"),
         ("Go", "go", GH + "golang/go"),
-        ("Bash", "gnubash", "https://savannah.gnu.org/git/?group=bash"),
     ]),
     ("backend", [
-        ("FastAPI", "fastapi", GH + "fastapi/fastapi"),
         ("Nextcloud AppAPI", "nextcloud", GH + "nextcloud/app_api"),
         ("Symfony", "symfony", GH + "symfony/symfony"),
         ("pytest", "pytest", GH + "pytest-dev/pytest"),
@@ -85,7 +90,6 @@ ROWS = [
     ("data", [
         ("PostgreSQL", "postgresql", GH + "postgres/postgres"),
         ("SQLite", "sqlite", GH + "sqlite/sqlite"),
-        ("MariaDB", "mariadb", GH + "MariaDB/server"),
         ("Redis", "redis", GH + "redis/redis"),
         ("ChromaDB", "own:database", GH + "chroma-core/chroma"),
     ]),

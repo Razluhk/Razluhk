@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="116" height="38" viewBox="0 0 116 38" role="img" aria-label="ChromaDB" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14">
+<style>@media (prefers-reduced-motion:no-preference){.m{animation:in .45s cubic-bezier(.2,.7,.2,1) 480ms both}@keyframes in{from{opacity:0;transform:translateY(4px)}}}</style>
+<g class="m">
+<rect x="2.5" y="4.5" width="111" height="29" rx="7.5" fill="#26221f" stroke="#4a443e"/>
+<path transform="translate(12 11) scale(0.6667)" fill="#c2bbb2" fill-rule="evenodd" d="M12 3c4.4 0 8 1.3 8 3s-3.6 3-8 3-8-1.3-8-3 3.6-3 8-3zM4 8.4c0 1.7 3.6 3 8 3s8-1.3 8-3v3.4c0 1.7-3.6 3-8 3s-8-1.3-8-3zM4 14.2c0 1.7 3.6 3 8 3s8-1.3 8-3v3.4c0 1.7-3.6 3-8 3s-8-1.3-8-3z"/>
+<text x="35.0" y="24.0" fill="#f4efe6" font-weight="600" textLength="67.4" lengthAdjust="spacingAndGlyphs">ChromaDB</text>
+</g>
+</svg>

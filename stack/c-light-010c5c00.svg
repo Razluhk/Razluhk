@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="74" height="38" viewBox="0 0 74 38" role="img" aria-label="C++" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14">
+<style>@media (prefers-reduced-motion:no-preference){.m{animation:in .45s cubic-bezier(.2,.7,.2,1) 90ms both}@keyframes in{from{opacity:0;transform:translateY(4px)}}}</style>
+<g class="m">
+<rect x="2.5" y="4.5" width="69" height="29" rx="7.5" fill="#f4efe6" stroke="#d9cfbc"/>
+<path transform="translate(12 11) scale(0.6667)" fill="#57504a" fill-rule="evenodd" d="M14.66 6.34A8 8 0 1 0 14.66 17.66L12.39 15.39A4.8 4.8 0 1 1 12.39 8.61ZM13.8 9.5h1.6v1.7h1.7v1.6h-1.7v1.7h-1.6v-1.7h-1.7v-1.6h1.7zM20 9.5h1.6v1.7h1.7v1.6h-1.7v1.7H20v-1.7h-1.7v-1.6H20z"/>
+<text x="35.0" y="24.0" fill="#1c1917" font-weight="600" textLength="25.3" lengthAdjust="spacingAndGlyphs">C++</text>
+</g>
+</svg>

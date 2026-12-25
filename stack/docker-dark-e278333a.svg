@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="38" viewBox="0 0 100 38" role="img" aria-label="Docker" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="14">
+<style>@media (prefers-reduced-motion:no-preference){.m{animation:in .45s cubic-bezier(.2,.7,.2,1) 630ms both}@keyframes in{from{opacity:0;transform:translateY(4px)}}}</style>
+<g class="m">
+<rect x="2.5" y="4.5" width="95" height="29" rx="7.5" fill="#26221f" stroke="#4a443e"/>
+<path transform="translate(12 11) scale(0.6667)" fill="#c2bbb2" d="M20.5 5A2.5 2.5 0 0 0 18 7.5 2.5 2.5 0 0 0 15.5 5H12v2a3 3 0 0 0 3 3h1.5v1.5H15A4.5 4.5 0 0 1 10.5 7V5H4a4 4 0 0 0-4 4v6a4 4 0 0 0 4 4h11a4 4 0 0 0 4-4v-5h2a3 3 0 0 0 3-3V5Z"/>
+<text x="35.0" y="24.0" fill="#f4efe6" font-weight="600" textLength="50.6" lengthAdjust="spacingAndGlyphs">Docker</text>
+</g>
+</svg>
