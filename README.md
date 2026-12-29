@@ -69,8 +69,8 @@ I am publishing my projects piece by piece, so this list will grow.
 <p>
   <a href="#in-numbers"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/label-github-dark-affba688.svg"><img src="stack/label-github-light-e9780abe.svg" alt="github:"></picture></a>
   <a href="https://github.com/Razluhk?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/figure-1-dark-01df21f6.svg"><img src="stack/figure-1-light-5c823b02.svg" alt="4 projects"></picture></a>
-  <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20is%3Apublic%20author%3ARazluhk%20-user%3ARazluhk"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/figure-2-dark-d890cab5.svg"><img src="stack/figure-2-light-996838b7.svg" alt="12 upstream PRs"></picture></a>
-  <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20is%3Apublic%20author%3ARazluhk%20-user%3ARazluhk%20is%3Amerged"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/figure-3-dark-7ce48a11.svg"><img src="stack/figure-3-light-f5f51b24.svg" alt="7 merged"></picture></a>
+  <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20is%3Apublic%20author%3ARazluhk%20-user%3ARazluhk"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/figure-2-dark-82f7b523.svg"><img src="stack/figure-2-light-d9c6b721.svg" alt="13 upstream PRs"></picture></a>
+  <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr%20is%3Apublic%20author%3ARazluhk%20-user%3ARazluhk%20is%3Amerged"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/figure-3-dark-3294809c.svg"><img src="stack/figure-3-light-fa1258a4.svg" alt="8 merged"></picture></a>
   <br>
   <a href="#in-numbers"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/label-code-dark-6e97c467.svg"><img src="stack/label-code-light-db1e1fdb.svg" alt="code:"></picture></a>
   <a href="https://github.com/Razluhk?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="stack/code-bar-dark-8520152d.svg"><img src="stack/code-bar-light-0e39e369.svg" alt="Public code by language"></picture></a>
